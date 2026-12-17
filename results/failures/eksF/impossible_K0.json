@@ -1,0 +1,385 @@
+{
+  "test": "impossible",
+  "arm": "K0",
+  "what": "1 job asks for 20 CPU (no node has that) + 10 normal L1 jobs. Does the stuck job block the others, and is the reason visible (pod condition / event)?",
+  "run_id": "fail-impossible-k0-162121",
+  "started": "2026-12-02T16:21:21.294092",
+  "jobs": 11,
+  "pods": [
+    {
+      "pod": "rp-fail-impossible-k0-162121-001-4tszz",
+      "job": "rp-fail-impossible-k0-162121-001",
+      "node": null,
+      "phase": "Pending",
+      "scheduled_condition": "False",
+      "scheduled_reason": "Unschedulable",
+      "scheduled_message": "0/3 nodes are available: 3 Insufficient cpu. no new claims to deallocate, preemption: 0/3 nodes are available: 3 Preemption is not helpful for scheduling.",
+      "waiting_reason": null,
+      "terminated_reason": null,
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:27Z",
+      "scheduled_at": "2026-12-03T00:21:27Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-002-wdk7s",
+      "job": "rp-fail-impossible-k0-162121-002",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:27Z",
+      "scheduled_at": "2026-12-03T00:21:27Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-003-pcxhk",
+      "job": "rp-fail-impossible-k0-162121-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:27Z",
+      "scheduled_at": "2026-12-03T00:21:27Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-004-tt84v",
+      "job": "rp-fail-impossible-k0-162121-004",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-005-dfkz2",
+      "job": "rp-fail-impossible-k0-162121-005",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-006-bqckr",
+      "job": "rp-fail-impossible-k0-162121-006",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-007-m5vtw",
+      "job": "rp-fail-impossible-k0-162121-007",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-008-l5kwm",
+      "job": "rp-fail-impossible-k0-162121-008",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-009-h6pxv",
+      "job": "rp-fail-impossible-k0-162121-009",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-010-ppdc8",
+      "job": "rp-fail-impossible-k0-162121-010",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    },
+    {
+      "pod": "rp-fail-impossible-k0-162121-011-nn5cc",
+      "job": "rp-fail-impossible-k0-162121-011",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:21:28Z",
+      "scheduled_at": "2026-12-03T00:21:28Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 1.0,
+      "pods": 11,
+      "placed": 10,
+      "done": 0
+    },
+    {
+      "t": 5.0,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 9.0,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 13.0,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 16.9,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 20.9,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 24.8,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 28.8,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 32.7,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 36.7,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 40.6,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 44.6,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 48.6,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 52.6,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 56.5,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 60.5,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 64.5,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 68.4,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 72.4,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 76.3,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 80.3,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 84.3,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 88.3,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    },
+    {
+      "t": 92.2,
+      "pods": 11,
+      "placed": 10,
+      "done": 10
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-impossible-k0-162121-001": [],
+    "rp-fail-impossible-k0-162121-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-impossible-k0-162121-011": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "FailedScheduling (default-scheduler)": 2,
+    "SuccessfulCreate (job-controller)": 11,
+    "Scheduled (default-scheduler)": 10,
+    "Pulled (kubelet)": 10,
+    "Created (kubelet)": 10,
+    "Started (kubelet)": 10,
+    "Completed (job-controller)": 10
+  },
+  "watched_s": 97.5,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 1.0,
+    "all_placed_s": null,
+    "placed": 10,
+    "succeeded": 10,
+    "failed": 0,
+    "never_placed": 1,
+    "nodes": {
+      "ip-192-168-48-70.us-west-2.compute.internal": 5,
+      "ip-192-168-78-112.us-west-2.compute.internal": 3,
+      "ip-192-168-24-133.us-west-2.compute.internal": 2
+    },
+    "on_target_node": 5,
+    "reasons": [
+      "Completed",
+      "Unschedulable"
+    ]
+  },
+  "status": "ok",
+  "ended": "2026-12-02T16:23:04.686741"
+}

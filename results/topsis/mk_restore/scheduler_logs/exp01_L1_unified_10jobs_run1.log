@@ -1,0 +1,286 @@
+2026-12-04 02:31:43 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:43 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 8.638 ms
+2026-12-04 02:31:44 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:44 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.452 ms
+2026-12-04 02:31:45 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:45 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 6.294 ms
+2026-12-04 02:31:46 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:46 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.651 ms
+2026-12-04 02:31:47 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:47 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 6.238 ms
+2026-12-04 02:31:48 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:48 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 8.690 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 10 pods waiting for topsis-scheduler, 3 nodes with active pods, in 11.345 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Found 10 unscheduled pods
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler getAvailableNodes Getting available nodes...
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler getAvailableNodes Found 3 ready nodes in 11 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Found 3 available nodes for scheduling
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-001-5vg2c at 2026-12-04T02:31:49.527036605Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-001-5vg2c on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.70, Available Memory: 7920087040.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 9 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 2 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.986670
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-001-5vg2c weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9867;2:minikube-m02=0.9581;3:minikube=0.0106
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-001-5vg2c in 12.025 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.539241519Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-001-5vg2c to node minikube-m03 (bind 7.260 ms, event 9.530 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-001-5vg2c scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 30.789 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 12.025 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 18.764 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-001-5vg2c annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-001-5vg2c uid=5f6a32eb-e681-4579-a91b-60303ae0056d node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509527 bound_ms=1796351509557 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=5.744 topsis_ms=4.882 bind_ms=7.260 event_ms=9.530 annotate_ms=17.731 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-002-pc5lr at 2026-12-04T02:31:49.577654031Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-002-pc5lr on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.60, Available Memory: 7852978176.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 3 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.975817
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-002-pc5lr weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9758;2:minikube-m02=0.9519;3:minikube=0.0183
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-002-pc5lr in 35.397 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.613317903Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-002-pc5lr to node minikube-m03 (bind 7.217 ms, event 4.845 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-002-pc5lr scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 48.331 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 35.397 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 12.934 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-002-pc5lr annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-002-pc5lr uid=88e8ac81-9a46-498a-9200-3c60153289c9 node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509577 bound_ms=1796351509625 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=1.433 topsis_ms=3.036 bind_ms=7.217 event_ms=4.845 annotate_ms=21.117 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-003-d9fkz at 2026-12-04T02:31:49.648613536Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-003-d9fkz on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.50, Available Memory: 7785869312.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.965257
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-003-d9fkz weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9653;2:minikube-m02=0.9458;3:minikube=0.0257
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-003-d9fkz in 5.895 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.654614634Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-003-d9fkz to node minikube-m03 (bind 8.789 ms, event 4.687 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-003-d9fkz scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.003 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 5.895 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 14.108 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-003-d9fkz annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-003-d9fkz uid=8aa22b1f-d758-405a-aac7-540087b869f4 node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509648 bound_ms=1796351509668 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=1.129 topsis_ms=2.361 bind_ms=8.789 event_ms=4.687 annotate_ms=17.154 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-004-qcc5n at 2026-12-04T02:31:49.687139121Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-004-qcc5n on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.40, Available Memory: 7718760448.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.955006
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-004-qcc5n weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9550;2:minikube-m02=0.9397;3:minikube=0.0330
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-004-qcc5n in 3.384 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.690642253Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-004-qcc5n to node minikube-m03 (bind 6.126 ms, event 4.923 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-004-qcc5n scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 15.127 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 3.384 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 11.743 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-004-qcc5n annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-004-qcc5n uid=64f83168-c568-46d2-8a53-a36616d1d49c node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509687 bound_ms=1796351509702 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=1.042 topsis_ms=1.939 bind_ms=6.126 event_ms=4.923 annotate_ms=15.605 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-005-qbws9 at 2026-12-04T02:31:49.719172248Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-005-qbws9 on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.30, Available Memory: 7651651584.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 1 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.945059
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-005-qbws9 weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9451;2:minikube-m02=0.9337;3:minikube=0.0402
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-005-qbws9 in 3.673 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.722980258Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-005-qbws9 to node minikube-m03 (bind 6.258 ms, event 4.639 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-005-qbws9 scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 15.270 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 3.673 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 11.597 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-005-qbws9 annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-005-qbws9 uid=9da1b388-1f6e-4b40-981e-45399531a0ae node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509719 bound_ms=1796351509734 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=0.680 topsis_ms=2.539 bind_ms=6.258 event_ms=4.639 annotate_ms=15.254 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-006-ffpn9 at 2026-12-04T02:31:49.750995052Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-006-ffpn9 on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.20, Available Memory: 7584542720.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.935406
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-006-ffpn9 weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9354;2:minikube-m02=0.9278;3:minikube=0.0471
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-006-ffpn9 in 4.102 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.755182407Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-006-ffpn9 to node minikube-m03 (bind 11.200 ms, event 4.722 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-006-ffpn9 scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.636 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 4.102 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 16.534 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-006-ffpn9 annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-006-ffpn9 uid=2240a390-a996-48ec-9c54-b4093189362a node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509750 bound_ms=1796351509771 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=1.356 topsis_ms=2.334 bind_ms=11.200 event_ms=4.722 annotate_ms=15.778 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-007-8tpvv at 2026-12-04T02:31:49.788576223Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-007-8tpvv on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.10, Available Memory: 7517433856.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.926034
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-007-8tpvv weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9260;2:minikube-m02=0.9220;3:minikube=0.0540
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-007-8tpvv in 3.883 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.792589185Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-007-8tpvv to node minikube-m03 (bind 6.623 ms, event 7.527 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-007-8tpvv scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 18.717 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 3.883 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 14.833 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-007-8tpvv annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-007-8tpvv uid=7df585f0-ceab-4091-a948-472a3540177c node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509788 bound_ms=1796351509807 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=0.823 topsis_ms=2.623 bind_ms=6.623 event_ms=7.527 annotate_ms=16.442 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-008-b87rn at 2026-12-04T02:31:49.825055951Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-008-b87rn on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.00, Available Memory: 7450324992.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m03 with relative closeness 0.916930
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-008-b87rn weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m03 ranking=1:minikube-m03=0.9169;2:minikube-m02=0.9163;3:minikube=0.0615
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-008-b87rn in 3.270 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.828408058Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-008-b87rn to node minikube-m03 (bind 6.810 ms, event 7.238 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-008-b87rn scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 17.959 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 3.270 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 14.689 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-008-b87rn annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-008-b87rn uid=88b0a26e-3458-4a8a-b646-d93373f53f4e node=minikube-m03 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509825 bound_ms=1796351509843 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=0.906 topsis_ms=2.013 bind_ms=6.810 event_ms=7.238 annotate_ms=16.654 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-009-kdjkc at 2026-12-04T02:31:49.860568342Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-009-kdjkc on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.80, Available Memory: 7978807296.00, Balance: 0.02
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 10.90, Available Memory: 7383216128.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 2 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 1 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m02 with relative closeness 0.910752
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-009-kdjkc weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m02 ranking=1:minikube-m02=0.9108;2:minikube-m03=0.9081;3:minikube=0.0693
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-009-kdjkc in 3.250 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.863939622Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-009-kdjkc to node minikube-m02 (bind 9.273 ms, event 7.050 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-009-kdjkc scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.328 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 3.250 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 17.078 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-009-kdjkc annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-009-kdjkc uid=ba3244c8-0198-4061-8343-71200e518c7a node=minikube-m02 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509860 bound_ms=1796351509880 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=0.806 topsis_ms=2.107 bind_ms=9.273 event_ms=7.050 annotate_ms=23.195 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e01-r1-010-w6mgj at 2026-12-04T02:31:49.905387454Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e01-r1-010-w6mgj on 3 nodes
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.15, Available Memory: 8010264576.00, Balance: 0.04
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m02 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 11.70, Available Memory: 7911698432.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Node minikube-m03 metrics - Execution Time: 8.25s, Energy: 756.94J, Available Cores: 10.90, Available Memory: 7383216128.00, Balance: 0.01
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 1 ms with timing breakdown:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node minikube-m02 with relative closeness 0.916238
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 756.9375 J (0.7569 kJ)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e01-r1-010-w6mgj weights=0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=init selected=minikube-m02 ranking=1:minikube-m02=0.9162;2:minikube-m03=0.9124;3:minikube=0.0694
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e01-r1-010-w6mgj in 2.530 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-04T02:31:49.908042620Z
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e01-r1-010-w6mgj to node minikube-m02 (bind 6.114 ms, event 4.834 ms)
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e01-r1-010-w6mgj scheduling metrics:
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 14.015 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 2.530 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 11.484 ms
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.7569 kJ
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e01-r1-010-w6mgj annotations
+2026-12-04 02:31:49 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e01-r1-010-w6mgj uid=922b87e0-a799-4662-a4a7-cf8bcb489afb node=minikube-m02 submitted_ms=1796351508715 created_ms=1796351509000 first_seen_ms=1796351509510 decision_start_ms=1796351509905 bound_ms=1796351509919 attempts=1 cluster_read_ms=11.345 nodes_read_ms=11.984 weights_read_ms=2.784 filter_ms=0.567 topsis_ms=1.482 bind_ms=6.114 event_ms=4.834 annotate_ms=10.107 weights=0.2000,0.2000,0.2000,0.2000,0.2000 weights_source=configmap weights_version=init
+2026-12-04 02:31:50 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:50 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 9.467 ms
+2026-12-04 02:31:51 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:51 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.925 ms
+2026-12-04 02:31:52 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:52 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 15.179 ms
+2026-12-04 02:31:53 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:53 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 11.642 ms
+2026-12-04 02:31:54 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:54 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 8.333 ms
+2026-12-04 02:31:55 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:56 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 22.090 ms
+2026-12-04 02:31:57 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:57 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 8.249 ms
+2026-12-04 02:31:58 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:58 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.802 ms
+2026-12-04 02:31:59 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:31:59 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 6.642 ms
+2026-12-04 02:32:01 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:32:01 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.968 ms
+2026-12-04 02:32:02 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:32:02 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 26.041 ms
+2026-12-04 02:32:03 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:32:03 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 6.794 ms
+2026-12-04 02:32:04 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:32:04 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 7.054 ms
+2026-12-04 02:32:05 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-04 02:32:05 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 10.300 ms

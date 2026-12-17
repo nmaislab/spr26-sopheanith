@@ -1,0 +1,5 @@
+# Namespace for the load pods. Create once: kubectl apply -f load\namespace.yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: reasonpod-load

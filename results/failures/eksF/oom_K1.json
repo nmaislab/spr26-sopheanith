@@ -1,0 +1,114 @@
+{
+  "test": "oom",
+  "arm": "K1",
+  "what": "3 jobs that use 400 MB with a 128Mi limit. Expected: OOMKilled, recorded as a failure.",
+  "run_id": "fail-oom-k1-162904",
+  "started": "2026-12-02T16:29:04.817420",
+  "jobs": 3,
+  "pods": [
+    {
+      "pod": "rp-fail-oom-k1-162904-001-5jgmr",
+      "job": "rp-fail-oom-k1-162904-001",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:12Z",
+      "scheduled_at": "2026-12-03T00:29:13Z"
+    },
+    {
+      "pod": "rp-fail-oom-k1-162904-002-h98xd",
+      "job": "rp-fail-oom-k1-162904-002",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:12Z",
+      "scheduled_at": "2026-12-03T00:29:13Z"
+    },
+    {
+      "pod": "rp-fail-oom-k1-162904-003-5wrz4",
+      "job": "rp-fail-oom-k1-162904-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:12Z",
+      "scheduled_at": "2026-12-03T00:29:13Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 4.8,
+      "pods": 3,
+      "placed": 3,
+      "done": 3
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-oom-k1-162904-001": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-oom-k1-162904-002": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-oom-k1-162904-003": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ]
+  },
+  "events": {
+    "Pulled (kubelet)": 3,
+    "Created (kubelet)": 3,
+    "Started (kubelet)": 3,
+    "SuccessfulCreate (job-controller)": 3,
+    "BackoffLimitExceeded (job-controller)": 3,
+    "Scheduled (topsis-scheduler)": 3
+  },
+  "watched_s": 9.8,
+  "summary": {
+    "jobs_failed": 3,
+    "job_fail_reasons": [
+      "BackoffLimitExceeded"
+    ],
+    "first_placed_s": 0.9,
+    "all_placed_s": 0.9,
+    "placed": 3,
+    "succeeded": 0,
+    "failed": 3,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-48-70.us-west-2.compute.internal": 2,
+      "ip-192-168-78-112.us-west-2.compute.internal": 1
+    },
+    "on_target_node": 2,
+    "reasons": [
+      "OOMKilled"
+    ]
+  },
+  "scheduler_log": [
+    "2026-12-03 00:29:09 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=failtest-reset-162906 read_ms=15.817 at=1796257749929 (order: execution_time,energy,free_cpu,free_memory,balance)"
+  ],
+  "status": "ok",
+  "ended": "2026-12-02T16:29:22.968657"
+}

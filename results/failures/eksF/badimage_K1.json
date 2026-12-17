@@ -1,0 +1,102 @@
+{
+  "test": "badimage",
+  "arm": "K1",
+  "what": "3 jobs with an image name that does not exist. Expected: ErrImagePull / ImagePullBackOff, never runs.",
+  "run_id": "fail-badimage-k1-163008",
+  "started": "2026-12-02T16:30:08.030774",
+  "jobs": 3,
+  "pods": [
+    {
+      "pod": "rp-fail-badimage-k1-163008-001-lmfz4",
+      "job": "rp-fail-badimage-k1-163008-001",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Pending",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": "ErrImagePull",
+      "terminated_reason": null,
+      "pod_reason": null,
+      "created": "2026-12-03T00:30:15Z",
+      "scheduled_at": "2026-12-03T00:30:15Z"
+    },
+    {
+      "pod": "rp-fail-badimage-k1-163008-002-f7w7r",
+      "job": "rp-fail-badimage-k1-163008-002",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Pending",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": "ErrImagePull",
+      "terminated_reason": null,
+      "pod_reason": null,
+      "created": "2026-12-03T00:30:15Z",
+      "scheduled_at": "2026-12-03T00:30:16Z"
+    },
+    {
+      "pod": "rp-fail-badimage-k1-163008-003-hjbqj",
+      "job": "rp-fail-badimage-k1-163008-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Pending",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": "ErrImagePull",
+      "terminated_reason": null,
+      "pod_reason": null,
+      "created": "2026-12-03T00:30:15Z",
+      "scheduled_at": "2026-12-03T00:30:17Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 1.0,
+      "pods": 3,
+      "placed": 2,
+      "done": 0
+    },
+    {
+      "t": 5.0,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-badimage-k1-163008-001": [],
+    "rp-fail-badimage-k1-163008-002": [],
+    "rp-fail-badimage-k1-163008-003": []
+  },
+  "events": {
+    "Pulling (kubelet)": 3,
+    "Failed (kubelet)": 9,
+    "BackOff (kubelet)": 3,
+    "SuccessfulCreate (job-controller)": 3,
+    "Scheduled (topsis-scheduler)": 3
+  },
+  "watched_s": 9.7,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 1.0,
+    "all_placed_s": 5.0,
+    "placed": 3,
+    "succeeded": 0,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-48-70.us-west-2.compute.internal": 2,
+      "ip-192-168-78-112.us-west-2.compute.internal": 1
+    },
+    "on_target_node": 2,
+    "reasons": [
+      "ErrImagePull"
+    ]
+  },
+  "scheduler_log": [
+    "2026-12-03 00:30:15 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=failtest-reset-163009 read_ms=6.421 at=1796257815991 (order: execution_time,energy,free_cpu,free_memory,balance)"
+  ],
+  "status": "ok",
+  "ended": "2026-12-02T16:30:31.580467"
+}

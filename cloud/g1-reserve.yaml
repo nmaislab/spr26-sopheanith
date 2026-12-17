@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: reasonpod-load
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: g1-cpu-hot, namespace: reasonpod-load, labels: {reasonpod-load: g1}}
+spec:
+  nodeName: ip-192-168-16-15.us-west-2.compute.internal
+  containers:
+  - name: hold
+    image: registry.k8s.io/pause:3.10
+    resources:
+      requests: {cpu: "2500m", memory: "100Mi"}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: g1-mem-hot, namespace: reasonpod-load, labels: {reasonpod-load: g1}}
+spec:
+  nodeName: ip-192-168-38-44.us-west-2.compute.internal
+  containers:
+  - name: hold
+    image: registry.k8s.io/pause:3.10
+    resources:
+      requests: {cpu: "100m", memory: "10Gi"}

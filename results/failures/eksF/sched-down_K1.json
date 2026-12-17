@@ -1,0 +1,247 @@
+{
+  "test": "sched-down",
+  "arm": "K1",
+  "what": "TOPSIS only: scale the scheduler to 0, submit 10 L1 jobs, wait 60 s, scale back to 1. Jobs must wait, then all be placed.",
+  "run_id": "fail-sched-down-k1-163635",
+  "started": "2026-12-02T16:36:35.937524",
+  "placed_while_down": 0,
+  "scheduler_back_at_s": 68.4,
+  "jobs": 10,
+  "pods": [
+    {
+      "pod": "rp-fail-sched-down-k1-163635-001-dfbgw",
+      "job": "rp-fail-sched-down-k1-163635-001",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-002-t6j54",
+      "job": "rp-fail-sched-down-k1-163635-002",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-003-gq6mq",
+      "job": "rp-fail-sched-down-k1-163635-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-004-zmq52",
+      "job": "rp-fail-sched-down-k1-163635-004",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-005-njxvf",
+      "job": "rp-fail-sched-down-k1-163635-005",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-006-kmhhv",
+      "job": "rp-fail-sched-down-k1-163635-006",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-007-snf6q",
+      "job": "rp-fail-sched-down-k1-163635-007",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-008-dht6g",
+      "job": "rp-fail-sched-down-k1-163635-008",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-009-5n9xb",
+      "job": "rp-fail-sched-down-k1-163635-009",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    },
+    {
+      "pod": "rp-fail-sched-down-k1-163635-010-9l5sz",
+      "job": "rp-fail-sched-down-k1-163635-010",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:44Z",
+      "scheduled_at": "2026-12-03T00:37:53Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 10,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 4.9,
+      "pods": 10,
+      "placed": 10,
+      "done": 0
+    },
+    {
+      "t": 8.8,
+      "pods": 10,
+      "placed": 10,
+      "done": 10
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-sched-down-k1-163635-001": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-down-k1-163635-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "Pulled (kubelet)": 10,
+    "Created (kubelet)": 10,
+    "Started (kubelet)": 10,
+    "SuccessfulCreate (job-controller)": 10,
+    "Completed (job-controller)": 10,
+    "Scheduled (topsis-scheduler)": 10
+  },
+  "watched_s": 79.6,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 4.9,
+    "all_placed_s": 4.9,
+    "placed": 10,
+    "succeeded": 10,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-24-133.us-west-2.compute.internal": 4,
+      "ip-192-168-78-112.us-west-2.compute.internal": 3,
+      "ip-192-168-48-70.us-west-2.compute.internal": 3
+    },
+    "on_target_node": 3,
+    "reasons": [
+      "Completed"
+    ]
+  },
+  "scheduler_log": [
+    "2026-12-03 00:37:52 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=failtest-reset-163637 read_ms=460.929 at=1796258272788 (order: execution_time,energy,free_cpu,free_memory,balance)"
+  ],
+  "status": "ok",
+  "ended": "2026-12-02T16:38:04.756856"
+}

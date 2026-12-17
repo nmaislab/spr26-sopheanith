@@ -1,0 +1,14 @@
+﻿NAME                                           STATUS   ROLES    AGE     VERSION                INTERNAL-IP      EXTERNAL-IP      OS-IMAGE                        KERNEL-VERSION                     CONTAINER-RUNTIME            SHAPE
+ip-192-168-19-156.us-west-2.compute.internal   Ready    <none>   4m59s   v1.34.12-eks-9adbfea   192.168.19.156   <public-ip>    Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   balanced
+ip-192-168-25-140.us-west-2.compute.internal   Ready    <none>   5m      v1.34.12-eks-9adbfea   192.168.25.140   <public-ip>   Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   cpu-rich
+ip-192-168-34-144.us-west-2.compute.internal   Ready    <none>   4m53s   v1.34.12-eks-9adbfea   192.168.34.144   <public-ip>     Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   mem-rich
+ip-192-168-44-12.us-west-2.compute.internal    Ready    <none>   5m      v1.34.12-eks-9adbfea   192.168.44.12    <public-ip>   Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   cpu-rich
+ip-192-168-58-3.us-west-2.compute.internal     Ready    <none>   4m59s   v1.34.12-eks-9adbfea   192.168.58.3     <public-ip>    Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   balanced
+ip-192-168-86-164.us-west-2.compute.internal   Ready    <none>   4m54s   v1.34.12-eks-9adbfea   192.168.86.164   <public-ip>    Amazon Linux 2023.12.20261118   6.12.115-140.210.amzn2023.x86_64   containerd://2.3.7+unknown   mem-rich
+NAME                                           SHAPE      CPU     MEM
+ip-192-168-19-156.us-west-2.compute.internal   balanced   3920m   15148020Ki
+ip-192-168-25-140.us-west-2.compute.internal   cpu-rich   3920m   6902768Ki
+ip-192-168-34-144.us-west-2.compute.internal   mem-rich   3920m   31466476Ki
+ip-192-168-44-12.us-west-2.compute.internal    cpu-rich   3920m   6847464Ki
+ip-192-168-58-3.us-west-2.compute.internal     balanced   3920m   15148020Ki
+ip-192-168-86-164.us-west-2.compute.internal   mem-rich   3920m   31466472Ki

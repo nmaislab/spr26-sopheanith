@@ -1,0 +1,19 @@
+[23:18:45] ReasonPod advisor mode=rule signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksB_competitive_conflict_r4_K2.jsonl
+[23:18:45] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[23:18:46] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-231843)
+[23:18:49] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2806.9 ms
+[23:18:51] UPDATE version=rule-0001-231849 weights=0.137,0.137,0.291,0.287,0.148 (CPU 83% on ip-192-168-18-96.us-west-2.compute.internal; memory 81% on ip-192-168-49-82.us-west-2.compute.internal) write 1780.1 ms
+[23:19:04] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2931.6 ms
+[23:19:06] UPDATE version=rule-0002-231904 weights=0.106,0.106,0.336,0.330,0.122 (CPU 83% on ip-192-168-18-96.us-west-2.compute.internal; memory 81% on ip-192-168-49-82.us-west-2.compute.internal) write 1969.0 ms
+[23:19:19] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2835.4 ms
+[23:19:21] UPDATE version=rule-0003-231919 weights=0.090,0.090,0.359,0.352,0.109 (CPU 83% on ip-192-168-18-96.us-west-2.compute.internal; memory 81% on ip-192-168-49-82.us-west-2.compute.internal) write 1828.4 ms
+[23:19:34] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2931.0 ms
+[23:19:36] UPDATE version=rule-0004-231934 weights=0.074,0.074,0.382,0.374,0.096 (CPU 83% on ip-192-168-18-96.us-west-2.compute.internal; memory 81% on ip-192-168-49-82.us-west-2.compute.internal) write 1939.9 ms
+[23:19:49] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 3153.4 ms
+[23:19:49] keep   weights=0.074,0.074,0.382,0.374,0.096 target=0.074,0.074,0.382,0.374,0.096 (change 0.000 < 0.02)
+[23:20:04] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 34%, ip-192-168-49-82.us-west-2.compute.internal cpu 94% mem 97%, ip-192-168-93-169.us-west-2.compute.internal cpu 94% mem 99% | waiting topsis 12 | read 3108.1 ms
+[23:20:06] UPDATE version=rule-0005-232004 weights=0.068,0.068,0.366,0.369,0.129 (CPU 94% on ip-192-168-93-169.us-west-2.compute.internal; memory 99% on ip-192-168-93-169.us-west-2.compute.internal; imbalance 33%) write 1902.7 ms
+[23:20:19] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 83%, ip-192-168-93-169.us-west-2.compute.internal cpu 77% mem 51% | waiting topsis 4 | read 3037.6 ms
+[23:20:21] UPDATE version=rule-0006-232019 weights=0.066,0.066,0.357,0.349,0.163 (CPU 89% on ip-192-168-49-82.us-west-2.compute.internal; memory 83% on ip-192-168-49-82.us-west-2.compute.internal; imbalance 42%) write 1803.5 ms
+[23:20:35] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 4126.3 ms
+[23:20:39] UPDATE version=rule-0007-232035 weights=0.070,0.070,0.369,0.362,0.129 (CPU 83% on ip-192-168-18-96.us-west-2.compute.internal; memory 81% on ip-192-168-49-82.us-west-2.compute.internal) write 3848.5 ms

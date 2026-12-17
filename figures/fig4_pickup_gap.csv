@@ -1,0 +1,9 @@
+scenario,flow_gap_K1_minus_K0_s,latency_gap_K1_minus_K0_s
+Moderate L3,1.01,1.43
+Competitive L3,1.28,1.46
+Moderate conflict,0.95,1.52
+Competitive conflict,1.33,1.49
+Relaxed L1,1.18,1.18
+Relaxed L2,0.83,3.05
+Relaxed L3,0.78,1.2
+Load change,0.54,1.01

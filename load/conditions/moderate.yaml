@@ -1,0 +1,41 @@
+﻿# MODERATE condition for EKS (3 x m5.xlarge, 3920m / about 14793Mi allocatable per node).
+# Same percentages as Minikube. System pods use about 250m / 350Mi per node.
+#   83-244 mixed       750m + 3300Mi  -> about 26% CPU, 25% memory
+#   16-15  CPU-hot     1800m + 500Mi  -> about 52% CPU, 6% memory
+#   38-44  memory-hot  50m + 7200Mi   -> about 7% CPU, 51% memory
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-mixed, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: ip-192-168-82-62.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "750m", memory: "3300Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-cpuhot, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: ip-192-168-10-228.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "1800m", memory: "500Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-memhot, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: ip-192-168-50-68.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "50m", memory: "7200Mi"}}

@@ -1,0 +1,19 @@
+[23:22:43] ReasonPod advisor mode=fixed signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksB_competitive_conflict_r5_K1.jsonl
+[23:22:43] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[23:22:44] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-232241)
+[23:22:47] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2873.1 ms
+[23:22:47] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:23:02] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2920.8 ms
+[23:23:02] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:23:17] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2900.3 ms
+[23:23:17] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:23:32] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 2861.9 ms
+[23:23:32] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:23:47] look: ip-192-168-18-96.us-west-2.compute.internal cpu 85% mem 13%, ip-192-168-49-82.us-west-2.compute.internal cpu 15% mem 88%, ip-192-168-93-169.us-west-2.compute.internal cpu 84% mem 72% | waiting topsis 11 | read 2936.3 ms
+[23:23:47] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:24:02] look: ip-192-168-18-96.us-west-2.compute.internal cpu 85% mem 13%, ip-192-168-49-82.us-west-2.compute.internal cpu 94% mem 97%, ip-192-168-93-169.us-west-2.compute.internal cpu 87% mem 79% | waiting topsis 12 | read 3426.7 ms
+[23:24:02] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:24:17] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 83%, ip-192-168-93-169.us-west-2.compute.internal cpu 77% mem 51% | waiting topsis 3 | read 2909.7 ms
+[23:24:17] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[23:24:35] look: ip-192-168-18-96.us-west-2.compute.internal cpu 83% mem 6%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-93-169.us-west-2.compute.internal cpu 51% mem 50% | waiting topsis 0 | read 6482.8 ms
+[23:24:35] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)

@@ -1,0 +1,15 @@
+[17:00:11] ReasonPod advisor mode=rule signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksC_relaxed_L2_r1_K2.jsonl
+[17:00:11] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[17:00:11] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-170009)
+[17:00:15] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3280.5 ms
+[17:00:16] UPDATE version=rule-0001-170015 weights=0.185,0.185,0.233,0.198,0.199 (cluster quiet, close to base weights) write 1841.1 ms
+[17:00:29] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2605.3 ms
+[17:00:31] UPDATE version=rule-0002-170029 weights=0.170,0.170,0.267,0.196,0.198 (cluster quiet, close to base weights) write 1722.1 ms
+[17:00:44] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2593.3 ms
+[17:00:44] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:01:01] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 4186.0 ms
+[17:01:01] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:01:14] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2688.0 ms
+[17:01:14] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:01:29] look: ip-192-168-24-133.us-west-2.compute.internal cpu 19% mem 5%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2485.8 ms
+[17:01:30] UPDATE version=rule-0003-170129 weights=0.153,0.153,0.299,0.189,0.206 (cluster quiet, close to base weights) write 1586.3 ms

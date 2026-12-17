@@ -1,0 +1,111 @@
+{
+  "test": "oom",
+  "arm": "K0",
+  "what": "3 jobs that use 400 MB with a 128Mi limit. Expected: OOMKilled, recorded as a failure.",
+  "run_id": "fail-oom-k0-162849",
+  "started": "2026-12-02T16:28:49.773779",
+  "jobs": 3,
+  "pods": [
+    {
+      "pod": "rp-fail-oom-k0-162849-001-wtztz",
+      "job": "rp-fail-oom-k0-162849-001",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:55Z",
+      "scheduled_at": "2026-12-03T00:28:55Z"
+    },
+    {
+      "pod": "rp-fail-oom-k0-162849-002-79mph",
+      "job": "rp-fail-oom-k0-162849-002",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:55Z",
+      "scheduled_at": "2026-12-03T00:28:55Z"
+    },
+    {
+      "pod": "rp-fail-oom-k0-162849-003-dp74r",
+      "job": "rp-fail-oom-k0-162849-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "OOMKilled",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:55Z",
+      "scheduled_at": "2026-12-03T00:28:55Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 1.0,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 4.9,
+      "pods": 3,
+      "placed": 3,
+      "done": 3
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-oom-k0-162849-001": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-oom-k0-162849-002": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-oom-k0-162849-003": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ]
+  },
+  "events": {
+    "Scheduled (default-scheduler)": 3,
+    "Pulled (kubelet)": 3,
+    "Created (kubelet)": 3,
+    "Started (kubelet)": 3,
+    "SuccessfulCreate (job-controller)": 3,
+    "BackoffLimitExceeded (job-controller)": 3
+  },
+  "watched_s": 9.4,
+  "summary": {
+    "jobs_failed": 3,
+    "job_fail_reasons": [
+      "BackoffLimitExceeded"
+    ],
+    "first_placed_s": 1.0,
+    "all_placed_s": 1.0,
+    "placed": 3,
+    "succeeded": 0,
+    "failed": 3,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-48-70.us-west-2.compute.internal": 2,
+      "ip-192-168-78-112.us-west-2.compute.internal": 1
+    },
+    "on_target_node": 2,
+    "reasons": [
+      "OOMKilled"
+    ]
+  },
+  "status": "ok",
+  "ended": "2026-12-02T16:29:04.816413"
+}

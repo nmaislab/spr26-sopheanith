@@ -1,0 +1,560 @@
+2026-12-03 00:44:13 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:13 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 12.126 ms
+2026-12-03 00:44:14 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:14 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 10.252 ms
+2026-12-03 00:44:15 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:15 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 11.178 ms
+2026-12-03 00:44:16 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:16 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 10.591 ms
+2026-12-03 00:44:17 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:17 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 18.101 ms
+2026-12-03 00:44:18 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:18 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 12.657 ms
+2026-12-03 00:44:19 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:19 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 12.890 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 2 pods waiting for topsis-scheduler, 3 nodes with active pods, in 12.373 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main Found 2 unscheduled pods
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler getAvailableNodes Getting available nodes...
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler getAvailableNodes Found 3 ready nodes in 10 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main Found 3 available nodes for scheduling
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-001-lvxvq at 2026-12-03T00:44:20.439355271Z
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-001-lvxvq on 3 nodes
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.67, Available Memory: 15301853184.00, Balance: 0.05
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15033421824.00, Balance: 0.08
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.57, Available Memory: 15364771840.00, Balance: 0.08
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.993325
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-001-lvxvq weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9933;2:ip-192-168-78-112.us-west-2.compute.internal=0.1527;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-001-lvxvq in 1.078 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:20.440470584Z
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-001-lvxvq to node ip-192-168-24-133.us-west-2.compute.internal (bind 7.773 ms, event 9.529 ms)
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-001-lvxvq scheduling metrics:
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 18.638 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.078 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 17.561 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-001-lvxvq annotations
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-001-lvxvq uid=5cbb7673-5129-49c7-8ff8-0b1ddc91bfda node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258660421 decision_start_ms=1796258660439 bound_ms=1796258660457 attempts=1 cluster_read_ms=12.373 nodes_read_ms=10.785 weights_read_ms=6.956 filter_ms=0.229 topsis_ms=0.613 bind_ms=7.773 event_ms=9.529 annotate_ms=15.576 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-002-ch92n at 2026-12-03T00:44:20.473912602Z
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-002-ch92n on 3 nodes
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.57, Available Memory: 15234744320.00, Balance: 0.07
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15033421824.00, Balance: 0.08
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.57, Available Memory: 15364771840.00, Balance: 0.08
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.961996
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-002-ch92n weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9620;2:ip-192-168-78-112.us-west-2.compute.internal=0.3985;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-002-ch92n in 0.992 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:20.474937956Z
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-002-ch92n to node ip-192-168-24-133.us-west-2.compute.internal (bind 7.067 ms, event 7.039 ms)
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-002-ch92n scheduling metrics:
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 15.333 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 0.992 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 14.341 ms
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-002-ch92n annotations
+2026-12-03 00:44:20 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-002-ch92n uid=22f6784e-cb21-4dee-b0dd-94b514d936b4 node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258660421 decision_start_ms=1796258660473 bound_ms=1796258660489 attempts=1 cluster_read_ms=12.373 nodes_read_ms=10.785 weights_read_ms=6.956 filter_ms=0.210 topsis_ms=0.619 bind_ms=7.067 event_ms=7.039 annotate_ms=15.402 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 16 pods waiting for topsis-scheduler, 3 nodes with active pods, in 17.693 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Found 16 unscheduled pods
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler getAvailableNodes Getting available nodes...
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler getAvailableNodes Found 3 ready nodes in 9 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Found 3 available nodes for scheduling
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-003-f2stl at 2026-12-03T00:44:21.539009705Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-003-f2stl on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15167635456.00, Balance: 0.09
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15033421824.00, Balance: 0.08
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.57, Available Memory: 15364771840.00, Balance: 0.08
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-003-f2stl weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.5986;3:ip-192-168-24-133.us-west-2.compute.internal=0.0415
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-003-f2stl in 0.994 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.540064820Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-003-f2stl to node ip-192-168-78-112.us-west-2.compute.internal (bind 7.124 ms, event 6.837 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-003-f2stl scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 15.240 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 0.994 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 14.245 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-003-f2stl annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-003-f2stl uid=33eff541-27d8-4944-bbb7-e2bd4ce1ac29 node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661539 bound_ms=1796258661554 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.187 topsis_ms=0.600 bind_ms=7.124 event_ms=6.837 annotate_ms=29.792 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-004-hm2bb at 2026-12-03T00:44:21.584376741Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-004-hm2bb on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15167635456.00, Balance: 0.09
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15033421824.00, Balance: 0.08
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15297662976.00, Balance: 0.10
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.932244
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-004-hm2bb weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.9322;2:ip-192-168-24-133.us-west-2.compute.internal=0.4921;3:ip-192-168-78-112.us-west-2.compute.internal=0.0678
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-004-hm2bb in 1.128 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.585537763Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-004-hm2bb to node ip-192-168-48-70.us-west-2.compute.internal (bind 10.123 ms, event 9.170 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-004-hm2bb scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.721 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.128 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 19.593 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-004-hm2bb annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-004-hm2bb uid=45785c13-41b9-4406-ad2a-8b33bd294075 node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661584 bound_ms=1796258661605 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.258 topsis_ms=0.694 bind_ms=10.123 event_ms=9.170 annotate_ms=13.696 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-005-v7sdx at 2026-12-03T00:44:21.619258385Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-005-v7sdx on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15167635456.00, Balance: 0.09
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 14966312960.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15297662976.00, Balance: 0.10
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.953197
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-005-v7sdx weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9532;2:ip-192-168-78-112.us-west-2.compute.internal=0.4310;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-005-v7sdx in 1.057 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.620350855Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-005-v7sdx to node ip-192-168-24-133.us-west-2.compute.internal (bind 16.792 ms, event 7.738 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-005-v7sdx scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 25.827 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.057 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 24.771 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-005-v7sdx annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-005-v7sdx uid=528ef610-0bf9-4624-a75b-bfef93864428 node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661619 bound_ms=1796258661645 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.226 topsis_ms=0.644 bind_ms=16.792 event_ms=7.738 annotate_ms=22.029 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-006-xvbld at 2026-12-03T00:44:21.667464921Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-006-xvbld on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15100526592.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 14966312960.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.47, Available Memory: 15297662976.00, Balance: 0.10
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-006-xvbld weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.5656;3:ip-192-168-24-133.us-west-2.compute.internal=0.0502
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-006-xvbld in 1.081 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.668585164Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-006-xvbld to node ip-192-168-78-112.us-west-2.compute.internal (bind 13.353 ms, event 7.265 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-006-xvbld scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 21.976 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.081 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 20.896 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-006-xvbld annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-006-xvbld uid=4ca45df3-0630-4adf-9826-15bfd9209162 node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661667 bound_ms=1796258661689 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.231 topsis_ms=0.687 bind_ms=13.353 event_ms=7.265 annotate_ms=28.872 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-007-xg9zm at 2026-12-03T00:44:21.718655183Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-007-xg9zm on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15100526592.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 14966312960.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15230554112.00, Balance: 0.12
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.917742
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-007-xg9zm weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.9177;2:ip-192-168-24-133.us-west-2.compute.internal=0.4922;3:ip-192-168-78-112.us-west-2.compute.internal=0.0823
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-007-xg9zm in 1.233 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.719924267Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-007-xg9zm to node ip-192-168-48-70.us-west-2.compute.internal (bind 7.263 ms, event 7.989 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-007-xg9zm scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 16.782 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.233 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 15.549 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-007-xg9zm annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-007-xg9zm uid=9c453670-7a28-4a67-96bd-966c058b6eeb node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661718 bound_ms=1796258661735 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.264 topsis_ms=0.797 bind_ms=7.263 event_ms=7.989 annotate_ms=38.154 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-008-2mkh2 at 2026-12-03T00:44:21.773949429Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-008-2mkh2 on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15100526592.00, Balance: 0.11
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 14899204096.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15230554112.00, Balance: 0.12
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.945275
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-008-2mkh2 weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9453;2:ip-192-168-78-112.us-west-2.compute.internal=0.4648;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-008-2mkh2 in 1.199 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.775189552Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-008-2mkh2 to node ip-192-168-24-133.us-west-2.compute.internal (bind 7.091 ms, event 7.862 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-008-2mkh2 scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 16.465 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.199 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 15.266 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-008-2mkh2 annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-008-2mkh2 uid=6cdee6b6-20b7-4473-b0c1-092e7ce4b342 node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661773 bound_ms=1796258661790 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.234 topsis_ms=0.802 bind_ms=7.091 event_ms=7.862 annotate_ms=27.374 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-009-5xrk2 at 2026-12-03T00:44:21.818159223Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-009-5xrk2 on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15033417728.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 14899204096.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.37, Available Memory: 15230554112.00, Balance: 0.12
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-009-5xrk2 weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.5318;3:ip-192-168-24-133.us-west-2.compute.internal=0.0579
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-009-5xrk2 in 1.046 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.819239796Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-009-5xrk2 to node ip-192-168-78-112.us-west-2.compute.internal (bind 11.872 ms, event 6.969 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-009-5xrk2 scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.134 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.046 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 19.088 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-009-5xrk2 annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-009-5xrk2 uid=fc50ce40-4666-4b55-9d27-a4dbdee7de73 node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661818 bound_ms=1796258661838 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.271 topsis_ms=0.606 bind_ms=11.872 event_ms=6.969 annotate_ms=27.783 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-010-nlwws at 2026-12-03T00:44:21.866406859Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-010-nlwws on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15033417728.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 14899204096.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15163445248.00, Balance: 0.14
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.903550
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-010-nlwws weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.9036;2:ip-192-168-24-133.us-west-2.compute.internal=0.4922;3:ip-192-168-78-112.us-west-2.compute.internal=0.0964
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-010-nlwws in 1.238 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.867681213Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-010-nlwws to node ip-192-168-48-70.us-west-2.compute.internal (bind 7.674 ms, event 7.325 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-010-nlwws scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 16.557 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.238 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 15.319 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-010-nlwws annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-010-nlwws uid=168e4dcc-8a7f-4910-a51d-f9341959cb11 node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661866 bound_ms=1796258661882 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.259 topsis_ms=0.791 bind_ms=7.674 event_ms=7.325 annotate_ms=29.743 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-011-mp2kx at 2026-12-03T00:44:21.913246746Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-011-mp2kx on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15033417728.00, Balance: 0.13
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14832095232.00, Balance: 0.15
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15163445248.00, Balance: 0.14
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.938327
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-011-mp2kx weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9383;2:ip-192-168-78-112.us-west-2.compute.internal=0.4985;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-011-mp2kx in 1.128 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.914413642Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-011-mp2kx to node ip-192-168-24-133.us-west-2.compute.internal (bind 7.684 ms, event 8.792 ms)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-011-mp2kx scheduling metrics:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 17.881 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.128 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 16.754 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-011-mp2kx annotations
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-011-mp2kx uid=9db6c226-85ee-4448-8056-38b1adcc30cd node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258660000 first_seen_ms=1796258661522 decision_start_ms=1796258661913 bound_ms=1796258661931 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.293 topsis_ms=0.637 bind_ms=7.684 event_ms=8.792 annotate_ms=49.117 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-012-wcv5n at 2026-12-03T00:44:21.980762598Z
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-012-wcv5n on 3 nodes
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14966308864.00, Balance: 0.16
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14832095232.00, Balance: 0.15
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.27, Available Memory: 15163445248.00, Balance: 0.14
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-012-wcv5n weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.4984;3:ip-192-168-24-133.us-west-2.compute.internal=0.0647
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-012-wcv5n in 1.275 ms
+2026-12-03 00:44:21 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:21.982116981Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-012-wcv5n to node ip-192-168-78-112.us-west-2.compute.internal (bind 12.561 ms, event 25.406 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-012-wcv5n scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 39.577 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.275 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 38.302 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-012-wcv5n annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-012-wcv5n uid=c29bdd50-c032-4e85-a75a-40b31e9a4281 node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258661980 bound_ms=1796258662020 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.259 topsis_ms=0.785 bind_ms=12.561 event_ms=25.406 annotate_ms=31.588 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-013-ghhld at 2026-12-03T00:44:22.052294940Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-013-ghhld on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14966308864.00, Balance: 0.16
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14832095232.00, Balance: 0.15
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 15096336384.00, Balance: 0.16
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.889664
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-013-ghhld weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.8897;2:ip-192-168-24-133.us-west-2.compute.internal=0.4923;3:ip-192-168-78-112.us-west-2.compute.internal=0.1103
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-013-ghhld in 1.429 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.053757727Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-013-ghhld to node ip-192-168-48-70.us-west-2.compute.internal (bind 8.726 ms, event 10.077 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-013-ghhld scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.548 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.429 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 19.120 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-013-ghhld annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-013-ghhld uid=ea3f9c43-d524-46a5-b43a-5cd1d6b9a06d node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662052 bound_ms=1796258662072 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.322 topsis_ms=0.900 bind_ms=8.726 event_ms=10.077 annotate_ms=55.873 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-014-7cqhg at 2026-12-03T00:44:22.129068472Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-014-7cqhg on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 14966308864.00, Balance: 0.16
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14764986368.00, Balance: 0.17
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 15096336384.00, Balance: 0.16
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.932408
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-014-7cqhg weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9324;2:ip-192-168-78-112.us-west-2.compute.internal=0.5311;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-014-7cqhg in 1.120 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.130224582Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-014-7cqhg to node ip-192-168-24-133.us-west-2.compute.internal (bind 9.669 ms, event 7.669 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-014-7cqhg scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 18.881 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.120 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 17.761 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-014-7cqhg annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-014-7cqhg uid=3daa6d33-a844-431a-b64e-1e4942cce58b node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662129 bound_ms=1796258662147 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.283 topsis_ms=0.649 bind_ms=9.669 event_ms=7.669 annotate_ms=41.120 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-015-72szp at 2026-12-03T00:44:22.189668924Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-015-72szp on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14899200000.00, Balance: 0.18
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14764986368.00, Balance: 0.17
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.17, Available Memory: 15096336384.00, Balance: 0.16
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-015-72szp weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.4662;3:ip-192-168-24-133.us-west-2.compute.internal=0.0705
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-015-72szp in 1.423 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.191130395Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-015-72szp to node ip-192-168-78-112.us-west-2.compute.internal (bind 17.187 ms, event 15.438 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-015-72szp scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 34.327 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.423 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 32.904 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-015-72szp annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-015-72szp uid=7b1de199-709d-438f-9e1c-aca219313384 node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662189 bound_ms=1796258662223 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.288 topsis_ms=0.890 bind_ms=17.187 event_ms=15.438 annotate_ms=22.388 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-016-kg6tr at 2026-12-03T00:44:22.246769911Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-016-kg6tr on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14899200000.00, Balance: 0.18
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14764986368.00, Balance: 0.17
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 15029227520.00, Balance: 0.19
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.876075
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-016-kg6tr weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.8761;2:ip-192-168-24-133.us-west-2.compute.internal=0.4924;3:ip-192-168-78-112.us-west-2.compute.internal=0.1239
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-016-kg6tr in 1.378 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.248176184Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-016-kg6tr to node ip-192-168-48-70.us-west-2.compute.internal (bind 11.242 ms, event 7.173 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-016-kg6tr scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.061 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.378 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 18.683 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-016-kg6tr annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-016-kg6tr uid=cb3fed1c-a85c-4b71-86dc-cae7f7e9c17d node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662246 bound_ms=1796258662266 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.329 topsis_ms=0.819 bind_ms=11.242 event_ms=7.173 annotate_ms=37.800 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-017-h29zx at 2026-12-03T00:44:22.304971540Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-017-h29zx on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 14899200000.00, Balance: 0.18
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14697877504.00, Balance: 0.19
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 15029227520.00, Balance: 0.19
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.927527
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-017-h29zx weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9275;2:ip-192-168-78-112.us-west-2.compute.internal=0.5623;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-017-h29zx in 1.344 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.306352981Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-017-h29zx to node ip-192-168-24-133.us-west-2.compute.internal (bind 8.579 ms, event 9.062 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-017-h29zx scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 19.425 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.344 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 18.082 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-017-h29zx annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-017-h29zx uid=6c1f1fe9-7edf-4882-9ec7-b3a3e9848cb1 node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662304 bound_ms=1796258662324 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.298 topsis_ms=0.856 bind_ms=8.579 event_ms=9.062 annotate_ms=32.714 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-018-pwg5d at 2026-12-03T00:44:22.357868854Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-018-pwg5d on 3 nodes
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14832091136.00, Balance: 0.20
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14697877504.00, Balance: 0.19
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 3.07, Available Memory: 15029227520.00, Balance: 0.19
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 1 ms with timing breakdown:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-78-112.us-west-2.compute.internal with relative closeness 1.000000
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-018-pwg5d weights=0.0125,0.0125,0.4562,0.2250,0.2938 source=configmap version=llm-0004-164406 selected=ip-192-168-78-112.us-west-2.compute.internal ranking=1:ip-192-168-78-112.us-west-2.compute.internal=1.0000;2:ip-192-168-48-70.us-west-2.compute.internal=0.4354;3:ip-192-168-24-133.us-west-2.compute.internal=0.0752
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-018-pwg5d in 2.346 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:22.360246443Z
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-018-pwg5d to node ip-192-168-78-112.us-west-2.compute.internal (bind 9.698 ms, event 8.367 ms)
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-018-pwg5d scheduling metrics:
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 20.679 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 2.346 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 18.333 ms
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-018-pwg5d annotations
+2026-12-03 00:44:22 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-018-pwg5d uid=43661aed-50e8-4dc5-8d3c-3b951b7e06ae node=ip-192-168-78-112.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258661522 decision_start_ms=1796258662357 bound_ms=1796258662378 attempts=1 cluster_read_ms=17.693 nodes_read_ms=9.985 weights_read_ms=5.794 filter_ms=0.921 topsis_ms=1.251 bind_ms=9.698 event_ms=8.367 annotate_ms=101.159 weights=0.0125,0.0125,0.4562,0.2250,0.2938 weights_source=configmap weights_version=llm-0004-164406
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 2 pods waiting for topsis-scheduler, 3 nodes with active pods, in 22.197 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main Found 2 unscheduled pods
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler getAvailableNodes Getting available nodes...
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler getAvailableNodes Found 3 ready nodes in 8 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main Found 3 available nodes for scheduling
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.0063,0.0063,0.4781,0.2625,0.2469 source=configmap version=llm-0005-164421 read_ms=6.943 at=1796258663518 (order: execution_time,energy,free_cpu,free_memory,balance)
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-019-sdd56 at 2026-12-03T00:44:23.518670458Z
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-019-sdd56 on 3 nodes
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14832091136.00, Balance: 0.20
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14697877504.00, Balance: 0.19
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14962118656.00, Balance: 0.21
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-48-70.us-west-2.compute.internal with relative closeness 0.819130
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-019-sdd56 weights=0.0063,0.0063,0.4781,0.2625,0.2469 source=configmap version=llm-0005-164421 selected=ip-192-168-48-70.us-west-2.compute.internal ranking=1:ip-192-168-48-70.us-west-2.compute.internal=0.8191;2:ip-192-168-24-133.us-west-2.compute.internal=0.4928;3:ip-192-168-78-112.us-west-2.compute.internal=0.1809
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-019-sdd56 in 1.354 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:23.520061617Z
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-019-sdd56 to node ip-192-168-48-70.us-west-2.compute.internal (bind 8.703 ms, event 7.371 ms)
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-019-sdd56 scheduling metrics:
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 17.770 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.354 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 16.416 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-019-sdd56 annotations
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-019-sdd56 uid=40eaa6d6-8f58-4241-94bc-1663906ed67a node=ip-192-168-48-70.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258663502 decision_start_ms=1796258663518 bound_ms=1796258663536 attempts=1 cluster_read_ms=22.197 nodes_read_ms=8.654 weights_read_ms=6.943 filter_ms=0.330 topsis_ms=0.793 bind_ms=8.703 event_ms=7.371 annotate_ms=36.288 weights=0.0063,0.0063,0.4781,0.2625,0.2469 weights_source=configmap weights_version=llm-0005-164421
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main Starting scheduling process for pod: rp-topsis-e02-r1-020-tjfqq at 2026-12-03T00:44:23.573106180Z
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Starting TOPSIS calculation for task rp-topsis-e02-r1-020-tjfqq on 3 nodes
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-24-133.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14832091136.00, Balance: 0.20
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-48-70.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.87, Available Memory: 14630768640.00, Balance: 0.21
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Node ip-192-168-78-112.us-west-2.compute.internal metrics - Execution Time: 8.25s, Energy: 256.99J, Available Cores: 2.97, Available Memory: 14962118656.00, Balance: 0.21
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule TOPSIS calculation completed in 0 ms with timing breakdown:
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Matrix creation: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Normalization: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Ideal solutions: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Separations: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule - Final selection: 0 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Selected node ip-192-168-24-133.us-west-2.compute.internal with relative closeness 0.906911
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule Estimated energy consumption: 256.9875 J (0.2570 kJ)
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler topsisSchedule RANKING pod=rp-topsis-e02-r1-020-tjfqq weights=0.0063,0.0063,0.4781,0.2625,0.2469 source=configmap version=llm-0005-164421 selected=ip-192-168-24-133.us-west-2.compute.internal ranking=1:ip-192-168-24-133.us-west-2.compute.internal=0.9069;2:ip-192-168-78-112.us-west-2.compute.internal=0.6414;3:ip-192-168-48-70.us-west-2.compute.internal=0.0000
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main TOPSIS calculation completed for pod rp-topsis-e02-r1-020-tjfqq in 1.019 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler bindPodToNode Starting pod binding process at 2026-12-03T00:44:23.574168433Z
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler bindPodToNode Successfully bound pod rp-topsis-e02-r1-020-tjfqq to node ip-192-168-24-133.us-west-2.compute.internal (bind 7.321 ms, event 9.248 ms)
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics Pod rp-topsis-e02-r1-020-tjfqq scheduling metrics:
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Total scheduling time: 17.845 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - TOPSIS calculation time: 1.019 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Binding time: 16.826 ms
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler$SchedulingMetrics logMetrics - Energy consumption: 0.2570 kJ
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler storeSchedulingMetrics Stored scheduling metrics in pod rp-topsis-e02-r1-020-tjfqq annotations
+2026-12-03 00:44:23 INFO com.scheduler.TopsisScheduler main TIMING pod=rp-topsis-e02-r1-020-tjfqq uid=617fffd7-2476-4ed6-b991-91b8a45ee136 node=ip-192-168-24-133.us-west-2.compute.internal submitted_ms=1796258658278 created_ms=1796258661000 first_seen_ms=1796258663502 decision_start_ms=1796258663573 bound_ms=1796258663590 attempts=1 cluster_read_ms=22.197 nodes_read_ms=8.654 weights_read_ms=6.943 filter_ms=0.225 topsis_ms=0.618 bind_ms=7.321 event_ms=9.248 annotate_ms=29.866 weights=0.0063,0.0063,0.4781,0.2625,0.2469 weights_source=configmap weights_version=llm-0005-164421
+2026-12-03 00:44:24 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:24 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 19.899 ms
+2026-12-03 00:44:25 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:25 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 36.256 ms
+2026-12-03 00:44:26 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:26 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 49.858 ms
+2026-12-03 00:44:27 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:27 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.134 ms
+2026-12-03 00:44:28 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:28 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 20.419 ms
+2026-12-03 00:44:29 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:29 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.855 ms
+2026-12-03 00:44:30 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:30 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 22.252 ms
+2026-12-03 00:44:31 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:31 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.202 ms
+2026-12-03 00:44:32 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:32 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 19.852 ms
+2026-12-03 00:44:33 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:33 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 17.544 ms
+2026-12-03 00:44:34 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:34 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 20.606 ms
+2026-12-03 00:44:35 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:35 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.949 ms
+2026-12-03 00:44:36 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:36 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 18.656 ms
+2026-12-03 00:44:37 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:37 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 15.578 ms
+2026-12-03 00:44:38 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:38 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 18.461 ms
+2026-12-03 00:44:39 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:39 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.941 ms
+2026-12-03 00:44:40 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:40 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 17.527 ms
+2026-12-03 00:44:41 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:42 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 33.352 ms
+2026-12-03 00:44:43 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:43 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 18.121 ms
+2026-12-03 00:44:44 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:44 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 17.701 ms
+2026-12-03 00:44:44 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.0031,0.0031,0.4391,0.2313,0.3234 source=configmap version=llm-0006-164436 read_ms=6.283 at=1796258684070 (order: execution_time,energy,free_cpu,free_memory,balance)
+2026-12-03 00:44:45 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:45 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 41.511 ms
+2026-12-03 00:44:46 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:46 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 16.056 ms
+2026-12-03 00:44:47 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-03 00:44:47 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 62.426 ms

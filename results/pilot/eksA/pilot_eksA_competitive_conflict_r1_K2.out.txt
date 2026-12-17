@@ -1,0 +1,20 @@
+[13:41:26] ReasonPod advisor mode=rule signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksA_competitive_conflict_r1_K2.jsonl
+[13:41:26] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[13:41:27] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-134123)
+[13:41:30] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 2936.1 ms
+[13:41:32] UPDATE version=rule-0001-134130 weights=0.137,0.137,0.286,0.287,0.152 (CPU 80% on ip-192-168-16-15.us-west-2.compute.internal; memory 81% on ip-192-168-38-44.us-west-2.compute.internal) write 1917.3 ms
+[13:41:45] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 2891.2 ms
+[13:41:46] UPDATE version=rule-0002-134145 weights=0.106,0.106,0.330,0.331,0.128 (CPU 80% on ip-192-168-16-15.us-west-2.compute.internal; memory 81% on ip-192-168-38-44.us-west-2.compute.internal) write 1861.2 ms
+[13:42:00] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 3043.8 ms
+[13:42:02] UPDATE version=rule-0003-134200 weights=0.090,0.090,0.351,0.353,0.116 (CPU 80% on ip-192-168-16-15.us-west-2.compute.internal; memory 81% on ip-192-168-38-44.us-west-2.compute.internal) write 1885.8 ms
+[13:42:15] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 3052.2 ms
+[13:42:17] UPDATE version=rule-0004-134215 weights=0.074,0.074,0.373,0.375,0.104 (CPU 80% on ip-192-168-16-15.us-west-2.compute.internal; memory 81% on ip-192-168-38-44.us-west-2.compute.internal) write 1890.8 ms
+[13:42:30] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 3663.8 ms
+[13:42:30] keep   weights=0.074,0.074,0.373,0.375,0.104 target=0.074,0.074,0.373,0.375,0.104 (change 0.000 < 0.02)
+[13:42:46] look: ip-192-168-16-15.us-west-2.compute.internal cpu 96% mem 48%, ip-192-168-38-44.us-west-2.compute.internal cpu 94% mem 97%, ip-192-168-83-244.us-west-2.compute.internal cpu 94% mem 92% | waiting topsis 12 | read 4130.1 ms
+[13:42:48] UPDATE version=rule-0005-134246 weights=0.063,0.063,0.365,0.370,0.138 (CPU 96% on ip-192-168-16-15.us-west-2.compute.internal; memory 97% on ip-192-168-38-44.us-west-2.compute.internal; imbalance 24%) write 2100.9 ms
+[13:43:00] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 89% mem 83%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 4 | read 3353.3 ms
+[13:43:02] UPDATE version=rule-0006-134300 weights=0.063,0.063,0.356,0.349,0.169 (CPU 89% on ip-192-168-38-44.us-west-2.compute.internal; memory 83% on ip-192-168-38-44.us-west-2.compute.internal; imbalance 43%) write 1873.5 ms
+[13:43:15] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 3492.4 ms
+[13:43:18] UPDATE version=rule-0007-134315 weights=0.069,0.069,0.364,0.362,0.136 (CPU 80% on ip-192-168-16-15.us-west-2.compute.internal; memory 81% on ip-192-168-38-44.us-west-2.compute.internal) write 3184.7 ms
+[13:43:30] look: ip-192-168-16-15.us-west-2.compute.internal cpu 80% mem 7%, ip-192-168-38-44.us-west-2.compute.internal cpu 13% mem 81%, ip-192-168-83-244.us-west-2.compute.internal cpu 54% mem 50% | waiting topsis 0 | read 3168.8 ms

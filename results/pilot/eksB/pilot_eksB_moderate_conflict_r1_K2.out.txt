@@ -1,0 +1,21 @@
+[20:40:49] ReasonPod advisor mode=rule signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksB_moderate_conflict_r1_K2.jsonl
+[20:40:49] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[20:40:50] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-204046)
+[20:40:54] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 4592.6 ms
+[20:40:57] UPDATE version=rule-0001-204054 weights=0.147,0.147,0.275,0.267,0.165 (CPU 55% on ip-192-168-18-96.us-west-2.compute.internal; memory 52% on ip-192-168-49-82.us-west-2.compute.internal) write 2402.8 ms
+[20:41:08] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3345.5 ms
+[20:41:10] UPDATE version=rule-0002-204108 weights=0.120,0.120,0.312,0.301,0.147 (CPU 55% on ip-192-168-18-96.us-west-2.compute.internal; memory 52% on ip-192-168-49-82.us-west-2.compute.internal) write 2307.9 ms
+[20:41:24] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 4064.3 ms
+[20:41:27] UPDATE version=rule-0003-204124 weights=0.093,0.093,0.349,0.335,0.129 (CPU 55% on ip-192-168-18-96.us-west-2.compute.internal; memory 52% on ip-192-168-49-82.us-west-2.compute.internal) write 2881.1 ms
+[20:41:39] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 4117.3 ms
+[20:41:39] keep   weights=0.093,0.093,0.349,0.335,0.129 target=0.093,0.093,0.349,0.335,0.129 (change 0.000 < 0.02)
+[20:41:53] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3531.5 ms
+[20:41:53] keep   weights=0.093,0.093,0.349,0.335,0.129 target=0.093,0.093,0.349,0.335,0.129 (change 0.000 < 0.02)
+[20:42:09] look: ip-192-168-18-96.us-west-2.compute.internal cpu 98% mem 54%, ip-192-168-49-82.us-west-2.compute.internal cpu 99% mem 82%, ip-192-168-93-169.us-west-2.compute.internal cpu 99% mem 88% | waiting topsis 11 | read 3810.2 ms
+[20:42:11] UPDATE version=rule-0004-204209 weights=0.079,0.079,0.371,0.344,0.126 (CPU 99% on ip-192-168-93-169.us-west-2.compute.internal; memory 88% on ip-192-168-93-169.us-west-2.compute.internal) write 2592.6 ms
+[20:42:25] look: ip-192-168-18-96.us-west-2.compute.internal cpu 80% mem 5%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 54%, ip-192-168-93-169.us-west-2.compute.internal cpu 66% mem 66% | waiting topsis 1 | read 4690.4 ms
+[20:42:27] UPDATE version=rule-0005-204225 weights=0.075,0.075,0.377,0.323,0.149 (CPU 89% on ip-192-168-49-82.us-west-2.compute.internal; memory 66% on ip-192-168-93-169.us-west-2.compute.internal; imbalance 29%) write 2112.4 ms
+[20:42:38] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3464.0 ms
+[20:42:40] UPDATE version=rule-0006-204238 weights=0.093,0.093,0.349,0.335,0.129 (CPU 55% on ip-192-168-18-96.us-west-2.compute.internal; memory 52% on ip-192-168-49-82.us-west-2.compute.internal) write 1909.3 ms
+[20:42:55] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 4726.4 ms
+[20:42:55] keep   weights=0.093,0.093,0.349,0.335,0.129 target=0.093,0.093,0.349,0.335,0.129 (change 0.000 < 0.02)

@@ -1,0 +1,45 @@
+# COMPETITIVE resource condition for the pilot (tight, jobs must wait):
+#   minikube      5 CPU + 3500Mi   -> about 51% CPU, 51% memory with system pods
+#   minikube-m02  9.5 CPU + 400Mi  -> about 81% CPU, 8% memory  (CPU is scarce here)
+#   minikube-m03  0.3 CPU + 6200Mi -> about 4% CPU, 80% memory  (memory is scarce here)
+# Room left for L3 jobs (500m / 512Mi): minikube about 7, m02 about 4, m03 about 3,
+# so only about 14 L3 jobs fit at once and the rest of a 40 job run waits.
+# L2 (250m / 256Mi): about 30 fit at once. L1 still never waits.
+#   on:  kubectl apply -f load\conditions\competitive.yaml
+#   off: kubectl delete -f load\conditions\competitive.yaml
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-cp, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: minikube
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "5", memory: "3500Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-m02, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: minikube-m02
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "9500m", memory: "400Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-m03, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: minikube-m03
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "300m", memory: "6200Mi"}}

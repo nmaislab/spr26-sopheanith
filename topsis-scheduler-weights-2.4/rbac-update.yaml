@@ -1,0 +1,29 @@
+# Same ClusterRole as GreenCube's scheduler-rbac.yaml, plus permissions the
+# repo code needs but the original file was missing:
+#   - patch pods:      the scheduler saves its timing and weights on each pod
+#   - create events:   the scheduler records a "Scheduled" event for each pod
+#   - get configmaps:  WEIGHTS 2.1 reads the TOPSIS weights from a ConfigMap
+#   - patch pods/status: WEIGHTS 2.3 marks pods that cannot be placed as Unschedulable
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: topsis-scheduler
+rules:
+- apiGroups: [""]
+  resources: ["pods", "nodes"]
+  verbs: ["get", "list", "watch"]
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["patch"]
+- apiGroups: [""]
+  resources: ["pods/status"]
+  verbs: ["patch", "update"]
+- apiGroups: [""]
+  resources: ["pods/binding"]
+  verbs: ["create"]
+- apiGroups: [""]
+  resources: ["events"]
+  verbs: ["create"]
+- apiGroups: [""]
+  resources: ["configmaps"]
+  verbs: ["get", "list", "watch"]

@@ -1,0 +1,23 @@
+[17:37:07] ReasonPod advisor mode=rule signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksC_relaxed_L3_r3_K2.jsonl
+[17:37:07] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[17:37:08] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-173704)
+[17:37:11] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3247.5 ms
+[17:37:13] UPDATE version=rule-0001-173711 weights=0.185,0.185,0.233,0.198,0.199 (cluster quiet, close to base weights) write 2186.2 ms
+[17:37:26] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3240.8 ms
+[17:37:28] UPDATE version=rule-0002-173726 weights=0.170,0.170,0.267,0.196,0.198 (cluster quiet, close to base weights) write 1970.0 ms
+[17:37:40] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2877.5 ms
+[17:37:40] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:37:56] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3165.5 ms
+[17:37:56] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:38:11] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 2971.5 ms
+[17:38:11] keep   weights=0.170,0.170,0.267,0.196,0.198 target=0.170,0.170,0.267,0.196,0.198 (change 0.000 < 0.02)
+[17:38:26] look: ip-192-168-24-133.us-west-2.compute.internal cpu 96% mem 26%, ip-192-168-48-70.us-west-2.compute.internal cpu 88% mem 24%, ip-192-168-78-112.us-west-2.compute.internal cpu 98% mem 25% | waiting topsis 0 | read 3004.3 ms
+[17:38:28] UPDATE version=rule-0003-173826 weights=0.128,0.128,0.391,0.197,0.155 (CPU 98% on ip-192-168-78-112.us-west-2.compute.internal) write 2058.9 ms
+[17:38:40] look: ip-192-168-24-133.us-west-2.compute.internal cpu 96% mem 26%, ip-192-168-48-70.us-west-2.compute.internal cpu 88% mem 24%, ip-192-168-78-112.us-west-2.compute.internal cpu 98% mem 25% | waiting topsis 0 | read 2784.5 ms
+[17:38:42] UPDATE version=rule-0004-173840 weights=0.108,0.108,0.453,0.198,0.134 (CPU 98% on ip-192-168-78-112.us-west-2.compute.internal) write 1753.1 ms
+[17:38:56] look: ip-192-168-24-133.us-west-2.compute.internal cpu 96% mem 26%, ip-192-168-48-70.us-west-2.compute.internal cpu 88% mem 24%, ip-192-168-78-112.us-west-2.compute.internal cpu 98% mem 25% | waiting topsis 0 | read 3253.8 ms
+[17:38:58] UPDATE version=rule-0005-173856 weights=0.097,0.097,0.484,0.198,0.123 (CPU 98% on ip-192-168-78-112.us-west-2.compute.internal) write 1878.9 ms
+[17:39:10] look: ip-192-168-24-133.us-west-2.compute.internal cpu 96% mem 26%, ip-192-168-48-70.us-west-2.compute.internal cpu 88% mem 24%, ip-192-168-78-112.us-west-2.compute.internal cpu 98% mem 25% | waiting topsis 0 | read 2807.7 ms
+[17:39:12] UPDATE version=rule-0006-173910 weights=0.087,0.087,0.515,0.199,0.112 (CPU 98% on ip-192-168-78-112.us-west-2.compute.internal) write 1785.5 ms
+[17:39:26] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3070.6 ms
+[17:39:28] UPDATE version=rule-0007-173926 weights=0.128,0.128,0.391,0.197,0.155 (cluster quiet, close to base weights) write 2060.4 ms

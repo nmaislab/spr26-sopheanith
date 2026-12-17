@@ -1,0 +1,38 @@
+scenario,arm,flow_mean_s,std_s,runs
+"Moderate, L3 (5 runs)",K0 default,86.8,0.4,5
+"Moderate, L3 (5 runs)",K1 fixed,87.8,0.7,5
+"Moderate, L3 (5 runs)",K2 rule,87.5,1.1,5
+"Moderate, L3 (5 runs)",K3 Ministral,87.9,0.8,5
+"Moderate, L3 (5 runs)",K3 Qwen,87.9,0.2,5
+"Competitive, L3 (5 runs)",K0 default,95.1,0.2,5
+"Competitive, L3 (5 runs)",K1 fixed,96.4,0.5,5
+"Competitive, L3 (5 runs)",K2 rule,95.9,0.3,5
+"Competitive, L3 (5 runs)",K3 Ministral,96.7,0.8,5
+"Competitive, L3 (5 runs)",K3 Qwen,96.7,0.5,5
+"Relaxed, L3 (3 runs)",K0 default,64.0,0.4,3
+"Relaxed, L3 (3 runs)",K1 fixed,64.8,0.4,3
+"Relaxed, L3 (3 runs)",K2 rule,64.5,0.5,3
+"Relaxed, L3 (3 runs)",K3 Ministral,64.5,0.2,3
+Load change mid-run (8 runs),K0 default,58.7,2.8,8
+Load change mid-run (8 runs),K1 fixed,59.3,1.4,8
+Load change mid-run (8 runs),K2 rule,59.1,0.9,8
+Load change mid-run (8 runs),K3 Ministral,59.5,1.3,8
+Load change mid-run (8 runs),K3 Qwen,58.6,0.6,8
+"Moderate, conflict mix (5 runs)",K0 default,14.7,1.0,5
+"Moderate, conflict mix (5 runs)",K1 fixed,15.6,0.7,5
+"Moderate, conflict mix (5 runs)",K2 rule,15.7,0.3,5
+"Moderate, conflict mix (5 runs)",K3 Ministral,16.1,0.3,5
+"Moderate, conflict mix (5 runs)",K3 Qwen,16.0,0.2,5
+"Competitive, conflict mix (5 runs)",K0 default,14.8,0.2,5
+"Competitive, conflict mix (5 runs)",K1 fixed,16.1,0.4,5
+"Competitive, conflict mix (5 runs)",K2 rule,15.7,0.3,5
+"Competitive, conflict mix (5 runs)",K3 Ministral,16.2,0.4,5
+"Competitive, conflict mix (5 runs)",K3 Qwen,16.1,0.4,5
+"Relaxed, L1 (3 runs)",K0 default,1.0,0.1,3
+"Relaxed, L1 (3 runs)",K1 fixed,2.1,0.1,3
+"Relaxed, L1 (3 runs)",K2 rule,2.1,0.1,3
+"Relaxed, L1 (3 runs)",K3 Ministral,2.1,0.1,3
+"Relaxed, L2 (3 runs)",K0 default,9.8,0.1,3
+"Relaxed, L2 (3 runs)",K1 fixed,10.6,0.5,3
+"Relaxed, L2 (3 runs)",K2 rule,10.0,0.3,3
+"Relaxed, L2 (3 runs)",K3 Ministral,10.2,0.7,3

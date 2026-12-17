@@ -1,0 +1,37 @@
+[21:08:46] ReasonPod advisor mode=fixed signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksE4_moderate_shift_r4_K0.jsonl
+[21:08:46] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[21:08:47] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-210844)
+[21:08:49] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-82-62.us-west-2.compute.internal cpu 28% mem 23% | waiting topsis 0 | read 2591.4 ms
+[21:08:49] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:09:05] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-82-62.us-west-2.compute.internal cpu 28% mem 23% | waiting topsis 0 | read 2663.5 ms
+[21:09:05] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:09:20] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-82-62.us-west-2.compute.internal cpu 28% mem 23% | waiting topsis 0 | read 2967.4 ms
+[21:09:20] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:09:36] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-82-62.us-west-2.compute.internal cpu 28% mem 23% | waiting topsis 0 | read 3711.7 ms
+[21:09:36] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:09:50] look: ip-192-168-10-228.us-west-2.compute.internal cpu 68% mem 88%, ip-192-168-50-68.us-west-2.compute.internal cpu 20% mem 93%, ip-192-168-82-62.us-west-2.compute.internal cpu 41% mem 92% | waiting topsis 0 | read 3410.9 ms
+[21:09:50] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:10:05] look: ip-192-168-10-228.us-west-2.compute.internal cpu 68% mem 88%, ip-192-168-50-68.us-west-2.compute.internal cpu 20% mem 93%, ip-192-168-82-62.us-west-2.compute.internal cpu 41% mem 92% | waiting topsis 0 | read 3073.6 ms
+[21:10:05] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:10:20] look: ip-192-168-10-228.us-west-2.compute.internal cpu 68% mem 88%, ip-192-168-50-68.us-west-2.compute.internal cpu 20% mem 93%, ip-192-168-82-62.us-west-2.compute.internal cpu 41% mem 92% | waiting topsis 0 | read 2767.3 ms
+[21:10:20] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:10:35] look: ip-192-168-10-228.us-west-2.compute.internal cpu 68% mem 88%, ip-192-168-50-68.us-west-2.compute.internal cpu 20% mem 93%, ip-192-168-82-62.us-west-2.compute.internal cpu 41% mem 92% | waiting topsis 0 | read 2797.6 ms
+[21:10:35] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:10:50] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 15% mem 66%, ip-192-168-82-62.us-west-2.compute.internal cpu 36% mem 65% | waiting topsis 0 | read 2805.1 ms
+[21:10:50] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:11:05] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 71% mem 52% | waiting topsis 0 | read 2847.5 ms
+[21:11:05] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:11:20] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2760.6 ms
+[21:11:20] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:11:35] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2744.5 ms
+[21:11:35] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:11:50] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2825.1 ms
+[21:11:50] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:12:05] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2876.7 ms
+[21:12:05] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:12:20] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2974.5 ms
+[21:12:20] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:12:35] look: ip-192-168-10-228.us-west-2.compute.internal cpu 91% mem 6%, ip-192-168-50-68.us-west-2.compute.internal cpu 89% mem 53%, ip-192-168-82-62.us-west-2.compute.internal cpu 66% mem 24% | waiting topsis 0 | read 2983.6 ms
+[21:12:35] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)
+[21:12:50] look: ip-192-168-10-228.us-west-2.compute.internal cpu 52% mem 5%, ip-192-168-50-68.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-82-62.us-west-2.compute.internal cpu 28% mem 23% | waiting topsis 0 | read 3033.6 ms
+[21:12:50] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (dry run)

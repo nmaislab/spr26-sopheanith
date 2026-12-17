@@ -1,0 +1,2 @@
+model,prompt,temperature,seed,first_load_s,memory_gb,latency_median_s,latency_p95_s,valid_rate,sensible_rate,max_weight_std_between_repeats,avg_distance_from_k2_rule
+mistral.ministral-3-8b-instruct,v2,1.0,,0.46,,0.882,1.08,20/20,7/15,0.1881,0.556

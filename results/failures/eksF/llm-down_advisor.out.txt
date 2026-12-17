@@ -1,0 +1,10 @@
+[16:38:30] ReasonPod advisor mode=llm signal=requests every 10.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\failtest_eksF_llm-down.jsonl
+[16:38:30] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[16:38:30] LLM start-up check skipped (--no-llm-check)
+[16:38:30] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version failtest-reset-163828)
+[16:38:36] LLM FAILED (<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>) [1/1 so far]
+[16:38:36] look: ip-192-168-24-133.us-west-2.compute.internal cpu 6% mem 1%, ip-192-168-48-70.us-west-2.compute.internal cpu 11% mem 3%, ip-192-168-78-112.us-west-2.compute.internal cpu 9% mem 1% | waiting topsis 0 | read 3084.6 ms
+[16:38:36] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)
+[16:38:45] LLM FAILED (<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>) [2/2 so far]
+[16:38:45] look: ip-192-168-24-133.us-west-2.compute.internal cpu 14% mem 3%, ip-192-168-48-70.us-west-2.compute.internal cpu 17% mem 4%, ip-192-168-78-112.us-west-2.compute.internal cpu 14% mem 2% | waiting topsis 3 | read 2791.3 ms
+[16:38:45] keep   weights=0.200,0.200,0.200,0.200,0.200 target=0.200,0.200,0.200,0.200,0.200 (change 0.000 < 0.02)

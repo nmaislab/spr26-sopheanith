@@ -1,0 +1,445 @@
+{
+  "test": "sched-restart",
+  "arm": "K1",
+  "what": "TOPSIS only: delete the scheduler pod, then right away submit 20 L2 jobs. Do all jobs still get placed by the new scheduler pod, and how long is the gap?",
+  "run_id": "fail-sched-restart-k1-163558",
+  "started": "2026-12-02T16:35:58.981753",
+  "deleted_scheduler_pod": "topsis-scheduler-85bc9946c7-qx8kq",
+  "scheduler_deleted_at_s": 0.0,
+  "jobs": 20,
+  "pods": [
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-001-w9jxp",
+      "job": "rp-fail-sched-restart-k1-163558-001",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-002-gz2ll",
+      "job": "rp-fail-sched-restart-k1-163558-002",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-003-2phvs",
+      "job": "rp-fail-sched-restart-k1-163558-003",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-004-cwpfr",
+      "job": "rp-fail-sched-restart-k1-163558-004",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-005-4ndrq",
+      "job": "rp-fail-sched-restart-k1-163558-005",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-006-qj78q",
+      "job": "rp-fail-sched-restart-k1-163558-006",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-007-8nwzg",
+      "job": "rp-fail-sched-restart-k1-163558-007",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-008-pstt5",
+      "job": "rp-fail-sched-restart-k1-163558-008",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-009-t28rd",
+      "job": "rp-fail-sched-restart-k1-163558-009",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-010-7nrfs",
+      "job": "rp-fail-sched-restart-k1-163558-010",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-011-9v4vs",
+      "job": "rp-fail-sched-restart-k1-163558-011",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:08Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-012-9s52f",
+      "job": "rp-fail-sched-restart-k1-163558-012",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-013-s56c7",
+      "job": "rp-fail-sched-restart-k1-163558-013",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:13Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-014-pfq2r",
+      "job": "rp-fail-sched-restart-k1-163558-014",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-015-2twqb",
+      "job": "rp-fail-sched-restart-k1-163558-015",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-016-dtngv",
+      "job": "rp-fail-sched-restart-k1-163558-016",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-017-97xsf",
+      "job": "rp-fail-sched-restart-k1-163558-017",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-018-g4rg4",
+      "job": "rp-fail-sched-restart-k1-163558-018",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-019-x822s",
+      "job": "rp-fail-sched-restart-k1-163558-019",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    },
+    {
+      "pod": "rp-fail-sched-restart-k1-163558-020-v4csd",
+      "job": "rp-fail-sched-restart-k1-163558-020",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:36:09Z",
+      "scheduled_at": "2026-12-03T00:36:14Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 1.0,
+      "pods": 20,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 4.9,
+      "pods": 20,
+      "placed": 19,
+      "done": 0
+    },
+    {
+      "t": 8.8,
+      "pods": 20,
+      "placed": 20,
+      "done": 0
+    },
+    {
+      "t": 12.7,
+      "pods": 20,
+      "placed": 20,
+      "done": 0
+    },
+    {
+      "t": 16.6,
+      "pods": 20,
+      "placed": 20,
+      "done": 11
+    },
+    {
+      "t": 20.5,
+      "pods": 20,
+      "placed": 20,
+      "done": 20
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-sched-restart-k1-163558-001": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-011": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-012": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-013": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-014": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-015": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-016": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-017": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-018": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-019": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-sched-restart-k1-163558-020": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "Pulled (kubelet)": 20,
+    "Created (kubelet)": 20,
+    "Started (kubelet)": 20,
+    "SuccessfulCreate (job-controller)": 20,
+    "Completed (job-controller)": 20,
+    "Scheduled (topsis-scheduler)": 20
+  },
+  "watched_s": 26.6,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 4.9,
+    "all_placed_s": 8.8,
+    "placed": 20,
+    "succeeded": 20,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-24-133.us-west-2.compute.internal": 7,
+      "ip-192-168-78-112.us-west-2.compute.internal": 7,
+      "ip-192-168-48-70.us-west-2.compute.internal": 6
+    },
+    "on_target_node": 6,
+    "reasons": [
+      "Completed"
+    ]
+  },
+  "scheduler_log": [
+    "2026-12-03 00:36:12 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=failtest-reset-163600 read_ms=398.780 at=1796258172535 (order: execution_time,energy,free_cpu,free_memory,balance)"
+  ],
+  "status": "ok",
+  "ended": "2026-12-02T16:36:35.936524"
+}

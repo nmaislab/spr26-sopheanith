@@ -1,310 +1,165 @@
-# ReasonPod - LLM-Driven Reasoning for Intelligent Resource Scheduling in Edge AIoT Systems
+# ReasonPod: Adaptive Multi-Criteria Kubernetes Scheduling with LLM-Guided Weight Selection
 
 **Student:** Sopheanith Ny
+**Faculty advisor:** Dr. Eyhab Al-Masri
+**Committee member:** Dr. Orlando Baiocchi
+**Lab:** NMAIS Lab, School of Engineering and Technology, University of Washington Tacoma
+**Release:** `v1.0-capstone` (the version the capstone report describes)
 
-**Supervisor:** Dr. Eyhab Al-Masri
+ReasonPod keeps a TOPSIS scheduler for Kubernetes (built from the lab's GreenCube code) but lets its five criteria weights change while the cluster runs. A weight advisor looks at the cluster every 15 seconds, picks new weights (fixed, a simple rule, or an LLM on Amazon Bedrock), checks and smooths them, and writes them to a ConfigMap. The scheduler reads the ConfigMap every cycle, so TOPSIS still makes every placement and the LLM never sits on the job path.
 
-**Institution:** University of Washington Tacoma
+## Main result
 
-## Project Description
+Across 236 runs and 8,720 jobs on AWS EKS, fixed, rule, and LLM weights were never significantly different, and no TOPSIS setup was faster than the default Kubernetes scheduler. The report explains why: the room check removes most choices before ranking, TOPSIS only sees what jobs request (not what they use), and the TOPSIS scheduler picks up jobs about 1 second later than the default.
 
-ReasonPod is a research project that improves how Kubernetes decides which node to run a workload on. The default Kubernetes scheduler picks nodes based on basic resource availability. ReasonPod replaces that with a smarter approach that combines TOPSIS, a multi-criteria decision algorithm, with a locally deployed large language model through Ollama. The LLM generates dynamic weights for five scheduling criteria: execution time, energy consumption, available CPU, available memory, and resource balance. Instead of treating all five criteria equally, ReasonPod adjusts the weights based on the type of workload being scheduled.
+## What is in this repository
 
-So far the baseline is in place. In the spring, the default Kubernetes scheduler was compared against the static TOPSIS scheduler across two workloads on a three-node Minikube cluster. The key finding is that TOPSIS chose a different node than the default scheduler in all twelve runs, which shows that TOPSIS makes deliberate multi-criteria decisions instead of simple resource checks. In October, three new workloads (small, medium, and large) were built as Kubernetes Jobs and run through the TOPSIS scheduler. The LLM weight generation has not been built yet and is planned for later this fall quarter.
-
-## Project Status
-
-| Done | Not started yet |
+| Path | What it is |
 |---|---|
-| Three-node Minikube cluster running and healthy | GKE cluster and migration from Minikube |
-| TOPSIS scheduler deployed and scheduling test jobs | Cluster monitoring module |
-| Spring baseline: default scheduler vs TOPSIS on two workloads | Ollama LLM reasoning service |
-| Small, medium, and large workloads as Kubernetes Jobs | Policy translation module |
-| | Dynamic weights inside the TOPSIS scheduler |
-| | Full experiments across workload types and competition levels |
+| `topsis-scheduler-weights-2.3/` | TOPSIS scheduler (Java) with cordon, taint, node selector and Unschedulable fixes. Every change from GreenCube is marked in the source. |
+| `topsis-scheduler-weights-2.4/` | Same as 2.3 with quieter logs. **This is the version used in every cloud run.** Has the Dockerfile and `rbac-update.yaml`. |
+| `advisor/reasonpod_advisor.py` | Weight advisor: `--mode fixed`, `rule`, or `llm`, with validation, smoothing, fallback, and a JSON log of every look. |
+| `advisor/llm_eval.py` | Offline LLM test, prompts v1 and v2, and the JSON answer schema. |
+| `advisor/weights_trail.py` | Joins the advisor log and the scheduler log: which weight version placed which pods. |
+| `cloud/` | eksctl cluster files (`cluster.yaml` 3 equal nodes, `cluster-hetero.yaml` 6 mixed nodes) and the scheduler deployment (`scheduler.yaml`, image pinned by digest). Minikube files are kept for development. |
+| `load/` | Background pods that create the moderate and competitive load levels. |
+| `workloads/` | Job code (L1, L2, L3, and the fault job used by the failure tests). |
+| `pilot.py` | Runs every scenario for all setups (K0 to K3), rotates the order, resumes if stopped, writes a manifest and a report. |
+| `run_experiment.py` | Submits one batch of jobs and collects per pod records. Used by `pilot.py`. |
+| `failure_tests.py` | The 12 failure tests (E5). |
+| `trace_report.py`, `pilot_report.py` | Reports from saved runs. |
+| `analysis/` | `make_tables.py` (Tables IX to XIV), `stats_tests.py` (Table XV and Appendix A), and their outputs. |
+| `figures/` | `make_figures.py` (Figs. 3 to 7), `make_fig1_architecture.py` (Fig. 1 and an editable diagrams.net file), and the figures. See `figures/README.md`. |
+| `results/` | Raw data from every run. See `DATA.md`. |
+| `notes/` | Run log and node lists from each cluster. |
+| `archive/spring-2026/` | Earlier work (Minikube TOPSIS vs default, first workloads). Not part of the final results. |
 
-## Code Credit
+## Rebuild every figure, table, and statistic (no cluster needed)
 
-The TOPSIS scheduler comes from the GreenCube project (https://github.com/nmaislab/GreenCube) by the AERIS Lab. I did not change the scheduling logic.
-
-| Component | Source |
-|---|---|
-| TopsisScheduler.java and the TOPSIS scoring logic | Reused from GreenCube |
-| Scheduler image `ppreejit/topsis-scheduler:v1` | Reused from GreenCube |
-| `kubernetes/scheduler-rbac.yaml` and `kubernetes/scheduler-deployment.yaml` | Taken from GreenCube |
-| Task annotation values (`task.type`, `task.size`, `task.loc`) | Follow the classes in the GreenCube README |
-| Three-node Minikube setup and scheduler deployment | My own work |
-| Spring workloads (linear regression and CNN simulation pods) | My own work |
-| Small, medium, and large workload Jobs | My own work |
-| TOPSIS test job | My own work |
-| Experiment runs, measurements, and results | My own work |
-| LLM reasoning service, policy translation, dynamic weights | Planned, not built yet |
-
-GreenCube is based on this paper: Preethika Pradeep and Eyhab Al-Masri, "GreenPod: Energy-Optimized Scheduling for AIoT Workloads Using TOPSIS," 2025 IEEE World AI IoT Congress (AIIoT).
-
-## Dataset / Workloads
-
-No external dataset download is needed. Every workload is a self-contained Python script embedded directly inside its YAML file.
-
-### Spring workloads (pods)
-
-**Task 1 - Linear Regression (small workload):**
-A Python script that generates 10,000 random data points and computes slope and intercept using ordinary least squares. Resource requests are set to 200m CPU and 128Mi memory.
-
-**Task 2 - CNN Inference Simulation (medium workload):**
-A Python script that simulates three convolutional layers with ReLU activations on a 32x32 input followed by a fully connected output layer, written using only the Python standard library. Resource requests are set to 500m CPU and 256Mi memory.
-
-Both YAML files are in the `workloads/` directory.
-
-### October workloads (Kubernetes Jobs)
-
-Three Jobs with clearly different resource demands. Each one uses the `python:3.10-slim` image and the `topsis-scheduler`. The data and model weights are random, so the goal is to put different amounts of load on the cluster and not to be accurate.
-
-| | Small | Medium | Large |
-|---|---|---|---|
-| What it does | Linear regression on 10,000 points | Linear regression on 500,000 points, learned over 20 passes (gradient descent) | CNN inference on 120 images (32x32) with two convolution layers |
-| CPU request / limit | 100m / 500m | 250m / 1000m | 500m / 1000m |
-| Memory request / limit | 64Mi / 128Mi | 256Mi / 512Mi | 512Mi / 1Gi |
-| Script run time | about 0.01 s | about 4 s | about 17 s |
-| Total Job time | 8 to 9 s | 15 to 18 s | 21 to 23 s |
-| `task.size` / `task.loc` | small / 110 | scalable / 185 | distributed / 435 |
-| File | `workloads/small/job-small.yaml` | `workloads/medium/job-medium.yaml` | `workloads/large/job-large.yaml` |
-
-All three Jobs use `completions: 1`, `backoffLimit: 0`, and `restartPolicy: Never`. The total Job time is longer than the script time because it includes the scheduler wait (the scheduler checks for new pods about every 10 seconds) and the container startup.
-
-There is also a small test Job with three pods (100m CPU, 64Mi memory each) that is used to show the scheduler's node choices in its logs: `workloads/test/topsis-test-job.yaml`.
-
-## Required Libraries
-
-The experiments so far do not require any external libraries. All workloads run entirely on Python's built-in modules inside the python:3.10-slim container image.
-
-The following libraries will be required for the full ReasonPod implementation later this quarter:
+This only reads saved data in `results/`. It takes about a minute.
 
 ```bash
-pip install kubernetes requests numpy
+python -m venv .venv
+# Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+
+python figures/make_fig1_architecture.py   # Fig. 1 (+ figures/fig1_architecture.drawio)
+python figures/make_figures.py             # Figs. 3 to 7 and their CSV data
+python analysis/make_tables.py             # Tables IX to XIV -> analysis/tables/
+python analysis/stats_tests.py             # Table XV and all 76 comparisons -> analysis/stats_tests.csv / .md
 ```
 
-| Library | Purpose |
+`analysis/stats_tests.md` is the same table as Appendix A of the report. Fig. 2 (the LLM prompt and answer) is copied from `results/advisor/pilot_eksH_relaxed_L3_r4_K3.jsonl`.
+
+## Run it on AWS EKS
+
+### Prerequisites
+
+| Tool | Version used |
 |---|---|
-| kubernetes | Interact with the Kubernetes API programmatically |
-| requests | Send prompts to LLM HTTP endpoint |
-| numpy | Numerical calculations in the policy translation module |
+| AWS account with EKS, ECR, and Amazon Bedrock in `us-west-2` | Bedrock models: `mistral.ministral-3-8b-instruct`, `qwen.qwen3-32b-v1:0` |
+| AWS CLI | 2.43.1 |
+| eksctl | 0.232.0 |
+| kubectl | 1.34 |
+| Docker | 28 (builds the scheduler; Java 17 and Maven run inside the build) |
+| Python | 3.12 (3.10 also works for the analysis scripts) |
 
-> Note: PyTorch and TensorFlow are not required. The CNN workloads are implemented using only Python's built-in math and random modules.
+You need an IAM user with permission for EKS, EC2, ECR, and Bedrock, set up with `aws configure` (region `us-west-2`), and a Bedrock API key. **Never put keys in the repository.** The advisor reads the Bedrock key from an environment variable:
 
-## Environment Setup
-
-- Python 3.10 (matches python:3.10-slim container image used in experiments)
-- Minikube v1.37.0
-- kubectl v1.34.1
-- Kubernetes v1.34.0 on all three nodes
-- Docker Desktop (required for Minikube driver). Open Docker Desktop and wait until it is running before starting Minikube, or Minikube will give a Docker connection error.
-
-```bash
-# Create and activate a virtual environment
-python -m venv venv
-venv\Scripts\activate        # Windows
-source venv/bin/activate     # Mac/Linux
-
-# Install dependencies (for later phases)
-pip install kubernetes requests numpy
+```powershell
+$env:REASONPOD_LLM_KEY = "<your Bedrock API key>"     # PowerShell
+# export REASONPOD_LLM_KEY="<your Bedrock API key>"   # bash
 ```
 
-## Running the TOPSIS Scheduler
+A 3 node cluster costs roughly $0.70 per hour. Set an AWS budget alert, and delete the cluster after every session.
 
-First make sure your Minikube cluster is running with three nodes:
+### 1. Create the cluster (about 13 minutes)
 
 ```bash
-minikube start --nodes=3 --driver=docker
+eksctl create cluster -f cloud/cluster.yaml          # 3 x m5.xlarge (E1, E2, E3, E5)
+# or: eksctl create cluster -f cloud/cluster-hetero.yaml   # 2 x c5, 2 x m5, 2 x r5 (E4)
 kubectl get nodes
 ```
 
-All three nodes (`minikube`, `minikube-m02`, `minikube-m03`) should show `Ready`.
-
-Deploy the TOPSIS scheduler to the cluster:
+### 2. Build and push the scheduler image
 
 ```bash
-kubectl apply -f kubernetes/scheduler-rbac.yaml
-kubectl apply -f kubernetes/scheduler-deployment.yaml
+cd topsis-scheduler-weights-2.4
+docker build -t topsis-scheduler:weights-2.4 .
+aws ecr create-repository --repository-name topsis-scheduler --region us-west-2
+aws ecr get-login-password --region us-west-2 | docker login --username AWS --password-stdin <AWS_ACCOUNT_ID>.dkr.ecr.us-west-2.amazonaws.com
+docker tag topsis-scheduler:weights-2.4 <AWS_ACCOUNT_ID>.dkr.ecr.us-west-2.amazonaws.com/topsis-scheduler:weights-2.4
+docker push <AWS_ACCOUNT_ID>.dkr.ecr.us-west-2.amazonaws.com/topsis-scheduler:weights-2.4
+cd ..
 ```
 
-Verify the scheduler is running:
+In `cloud/scheduler.yaml`, replace `<AWS_ACCOUNT_ID>` with your account ID and the digest with the one `docker push` printed. The image used for every run in the report had digest `sha256:a22845d689f1fa53809b9a900e0696292935836ce7b77a8ed90977035134eb72`.
+
+### 3. Deploy the scheduler and the weights ConfigMap
 
 ```bash
-kubectl get pods -n kube-system | grep topsis      # Windows PowerShell: use findstr topsis
+kubectl apply -f topsis-scheduler-weights-2.4/rbac-update.yaml
+kubectl apply -f cloud/scheduler.yaml
+kubectl -n kube-system rollout status deployment/topsis-scheduler
+kubectl -n kube-system get configmap reasonpod-weights -o yaml
 ```
 
-You should see the topsis-scheduler pod with a Running status.
+### 4. Point the load files at the new nodes
 
-Run the test Job and check which nodes the scheduler picked:
+Node names change every time a cluster is created. The background pods in `load/conditions/moderate.yaml` and `competitive.yaml` are pinned with `nodeName`, so replace the three node names there with the ones from `kubectl get nodes` (the first is the mixed node, then the CPU-hot node, then the memory-hot node).
+
+### 5. Run one experiment
+
+Example: the main comparison (E1) for one load level and one workload, all four setups, one run:
 
 ```bash
-kubectl apply -f workloads/test/topsis-test-job.yaml
-kubectl get pods -o wide
-kubectl logs -n kube-system deploy/topsis-scheduler | grep Binding     # Windows PowerShell: Select-String "Binding"
-kubectl delete job topsis-test-job
+python pilot.py --tag demo --conditions moderate --workloads L3 --arms K0 K1 K2 K3 --jobs 40 --runs 1 --real-cpu 0 --provider openai --api-url https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1/chat/completions --model mistral.ministral-3-8b-instruct
 ```
 
-Each pod should reach `Completed`, and the scheduler log should print one `Binding pod ... to node ...` line per pod.
+`pilot.py` starts the right advisor for each setup, waits 45 s, submits the jobs, collects the results, and stops the advisor. Results go to `results/pilot/demo/` (summary and report), `results/topsis/pilot_demo/<condition>_<workload>/<arm>/` and `results/default/pilot_demo/<condition>_<workload>/` (per pod records, and scheduler logs in `scheduler_logs/`), and `results/advisor/` (advisor logs). Add `--plan-only` to see what it will run first.
 
-## Running Experiments
+The exact command for every experiment in the report is the first line of each `results/pilot/<tag>/manifest.jsonl`. For K3 with Qwen use `--model qwen.qwen3-32b-v1:0`. For the load change test add `--workloads shift --shift-after 60`.
 
-### Spring experiments
-
-**Task 1 - Linear Regression:**
+Trace one placement back to its weights:
 
 ```bash
-# Default scheduler
-kubectl apply -f workloads/small_workload/linear-regression-default.yaml
-kubectl logs linear-regression-default
-kubectl delete pod linear-regression-default
-
-# TOPSIS scheduler
-kubectl apply -f workloads/small_workload/linear-regression-topsis.yaml
-kubectl logs linear-regression-topsis
-kubectl delete pod linear-regression-topsis
+python advisor/weights_trail.py --advisor-log results/advisor/<advisor log>.jsonl --scheduler-log results/topsis/pilot_<tag>/<condition>_<workload>/<arm>/scheduler_logs/<log>.log
 ```
 
-**Task 2 - CNN Inference:**
+Failure tests (E5): `python failure_tests.py --list`, then `python failure_tests.py --all --tag mytest --target-node <node name>`.
+
+### 6. Tear down (do not skip)
 
 ```bash
-# Default scheduler
-kubectl apply -f workloads/medium_workload/cnn-default.yaml
-kubectl logs cnn-default
-kubectl delete pod cnn-default
-
-# TOPSIS scheduler
-kubectl apply -f workloads/medium_workload/cnn-topsis.yaml
-kubectl logs cnn-topsis
-kubectl delete pod cnn-topsis
+eksctl delete cluster -f cloud/cluster.yaml     # or cluster-hetero.yaml
 ```
 
-### October workloads (small, medium, large)
+Check the EC2 and EKS consoles afterward to make sure nothing is left running.
 
-Run one Job at a time if you want clean timing, since they share the same machine.
+## Experiments in the report and where their data is
 
-```bash
-kubectl apply -f workloads/small/job-small.yaml
-kubectl apply -f workloads/medium/job-medium.yaml
-kubectl apply -f workloads/large/job-large.yaml
+| Report | Tag in `results/` | What |
+|---|---|---|
+| E1 | `eksB`, `eksB_qwen` | Equal nodes, moderate and competitive, L3 and conflict, 5 runs |
+| E2 | `eksC` | Equal nodes, relaxed, L1 to L3, 3 runs |
+| E3 | `eksE4`, `eksE4_qwen` | Equal nodes, load change in the middle of the run, 8 runs |
+| E4 | `eksH` | 6 mixed nodes (2 clusters), L3, conflict, load change, 5 runs |
+| E5 | `failures/eksF` | 12 failure tests |
+| Offline LLM tests | `llm_eval/`, `llm_eval_local/` | Cloud models (temperature test) and 7 local models |
 
-# wait about 45 seconds, then check where each pod ran and how long it took
-kubectl get pods -o wide
-kubectl get jobs
-kubectl logs job/workload-small
-kubectl logs job/workload-medium
-kubectl logs job/workload-large
+`eksA` and the `*_smoke`, `eks_g*`, and `mk_*` folders are setup checks and are not used in the report.
 
-# clean up
-kubectl delete job workload-small workload-medium workload-large
-```
+## Handoff: known issues and next steps
 
-## Output / Results
+- **Job pickup:** the scheduler checks for new pods once per second and reads the whole cluster each time. This costs every job about 1 to 1.5 s and is the main gap to the default scheduler. An event-driven queue (watch API) is the first thing to change.
+- **Requests, not real use:** TOPSIS, the room check, and the advisor all use resource requests. On mixed nodes this packed memory-heavy jobs on the 32 GB nodes. A usage-aware criterion (metrics-server is already read by the advisor) is the second thing to try.
+- **Prompt says all nodes are the same type:** prompt v2 in `advisor/llm_eval.py` states this. It was wrong for the mixed-node runs. Fix it before testing mixed nodes again.
+- **Workload metadata:** the LLM only sees cluster state, the same as the rule. Giving it task type, latency sensitivity, and priority is a natural next test.
+- **Advisor runs on a laptop:** each look and write takes about 2.5 to 3.3 s over the internet. Running the advisor inside the cluster or on EC2 would cut this.
+- **Bedrock is not fully repeatable** even at temperature 0 with a seed.
+- **Node names in `load/conditions/*.yaml`** must be updated after every new cluster.
+- **Energy** is an estimated criterion and was not measured.
 
-After each run, capture three things:
+## Report and appendix
 
-```bash
-# Completion time printed in pod logs
-kubectl logs <pod-name>            # for Jobs: kubectl logs job/<job-name>
-
-# Node placement and scheduling events
-kubectl describe pod <pod-name>
-
-# Resource utilization on the assigned node
-kubectl top nodes
-```
-
-For Jobs, `kubectl get jobs` shows the total Job duration, and the scheduler log shows the node it picked.
-
-All results are recorded manually from the commands above.
-
-### Spring baseline results (means over 3 runs per scheduler)
-
-| Workload | Scheduler | Node chosen (all 3 runs) | Scheduling latency | Completion time | CPU on node | Memory on node |
-|---|---|---|---|---|---|---|
-| Linear regression | Default | minikube-m02 | about 1 s | 0.0239 s | 43m | 327Mi (4%) |
-| Linear regression | TOPSIS | minikube (control plane) | about 2.3 s | 0.0253 s | 109m | 1530Mi (19%) |
-| CNN inference | Default | minikube-m02 | about 1 s | 0.2589 s | 30m | 285Mi (3%) |
-| CNN inference | TOPSIS | minikube (control plane) | about 1 s | 0.2545 s | 108m | 1127Mi (14%) |
-
-The default scheduler always chose `minikube-m02` and TOPSIS always chose the control plane node, and neither one ever changed its choice. Completion times were almost the same. The higher CPU and memory on the TOPSIS node comes from the control plane running the system pods, not from the workload. The one slow TOPSIS run (about 5 s) came from an image pull.
-
-### October workload results
-
-| Workload | Node chosen | Script run time | Total Job time |
-|---|---|---|---|
-| Small | minikube | 0.0124 s | 8 s |
-| Medium | minikube | 4.0038 s | 15 s |
-| Large | minikube | 17.2358 s | 21 s |
-
-These numbers come from one run of each Job on its own. A second run with all three Jobs at once gave nearly the same script times (0.0126 s, 4.3564 s, and 17.4566 s).
-
-### Limitations
-
-- The whole cluster runs on one physical machine through Docker Desktop, so the node a job lands on does not change how fast it runs.
-- TOPSIS placed every pod on the control plane node, so changing the workload size has not changed where it places pods yet.
-- The TOPSIS weights are still fixed at 0.2 for all five criteria, so this is the static baseline and not the LLM version.
-- CPU showed 0% in the spring runs, and live CPU and memory were not captured for the new Jobs, because the jobs finish faster than the metrics server samples (about every 15 seconds). The CPU and memory numbers for the new workloads are the requests and limits from the YAML files.
-- The run times come from only a few runs per job, not a large average.
-
-## Reproducing Results
-
-Run these commands in order from a clean cluster.
-
-```bash
-# Start cluster
-minikube start --nodes=3 --driver=docker
-kubectl get nodes
-
-# Deploy TOPSIS scheduler
-kubectl apply -f kubernetes/scheduler-rbac.yaml
-kubectl apply -f kubernetes/scheduler-deployment.yaml
-
-# Wait for scheduler to be ready
-kubectl get pods -n kube-system | grep topsis
-
-# Test Job: confirm TOPSIS schedules pods and logs the node
-kubectl apply -f workloads/test/topsis-test-job.yaml
-kubectl get pods -o wide
-kubectl logs -n kube-system deploy/topsis-scheduler | grep Binding
-kubectl delete job topsis-test-job
-
-# Small, medium, and large Jobs
-kubectl apply -f workloads/small/job-small.yaml
-kubectl apply -f workloads/medium/job-medium.yaml
-kubectl apply -f workloads/large/job-large.yaml
-kubectl get pods -o wide
-kubectl get jobs
-kubectl logs job/workload-small
-kubectl logs job/workload-medium
-kubectl logs job/workload-large
-kubectl delete job workload-small workload-medium workload-large
-
-# Spring Task 1 - run 3 times per scheduler, delete pod between each run
-kubectl apply -f workloads/small_workload/linear-regression-default.yaml
-kubectl logs linear-regression-default
-kubectl describe pod linear-regression-default
-kubectl top nodes
-kubectl delete pod linear-regression-default
-
-kubectl apply -f workloads/small_workload/linear-regression-topsis.yaml
-kubectl logs linear-regression-topsis
-kubectl describe pod linear-regression-topsis
-kubectl top nodes
-kubectl delete pod linear-regression-topsis
-
-# Spring Task 2 - run 3 times per scheduler, delete pod between each run
-kubectl apply -f workloads/medium_workload/cnn-default.yaml
-kubectl logs cnn-default
-kubectl describe pod cnn-default
-kubectl top nodes
-kubectl delete pod cnn-default
-
-kubectl apply -f workloads/medium_workload/cnn-topsis.yaml
-kubectl logs cnn-topsis
-kubectl describe pod cnn-topsis
-kubectl top nodes
-kubectl delete pod cnn-topsis
-```
-
-Repeat each spring block three times and record the completion time from logs, node placement from describe, and CPU and memory from top nodes after each run.
+The capstone report (IEEE format) describes all of this. Appendix A of the report lists all 76 significance tests; the same table is in `analysis/stats_tests.md` and `analysis/stats_tests.csv`.

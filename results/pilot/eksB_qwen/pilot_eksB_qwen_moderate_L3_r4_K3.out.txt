@@ -1,0 +1,52 @@
+[23:41:40] ReasonPod advisor mode=llm signal=requests every 15.0s -> C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7\results\advisor\pilot_eksB_qwen_moderate_L3_r4_K3.jsonl
+[23:41:40] criteria order: execution_time,energy,free_cpu,free_memory,balance
+[23:41:40] LLM ready: qwen.qwen3-32b-v1:0 prompt v2 (https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1/chat/completions, first answer 0.46 s), timeout 30.0 s, fallback keep
+[23:41:41] weights in ConfigMap now: 0.200,0.200,0.200,0.200,0.200 (version pilot-reset-234137)
+[23:41:45] llm    0.629 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is more unevenly distributed than memory, so balancing CPU usage is the priority.)
+[23:41:45] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3388.4 ms
+[23:41:47] UPDATE version=llm-0001-234145 weights=0.100,0.100,0.300,0.150,0.350 (CPU is more unevenly distributed than memory, so balancing CPU usage is the priority.) write 2192.4 ms
+[23:42:00] llm    0.578 s -> 0.000,0.000,0.200,0.500,0.300 (Memory is more unevenly distributed than CPU, so balance and free_memory should be prioritized.)
+[23:42:00] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3573.6 ms
+[23:42:03] UPDATE version=llm-0002-234200 weights=0.051,0.051,0.256,0.308,0.333 (Memory is more unevenly distributed than CPU, so balance and free_memory should be prioritized.) write 2263.5 ms
+[23:42:15] llm    0.679 s -> 0.000,0.000,0.400,0.300,0.300 (CPU and memory are unevenly distributed, with CPU being more imbalanced. Prioritize balancing CPU usage.)
+[23:42:15] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3280.3 ms
+[23:42:17] UPDATE version=llm-0003-234215 weights=0.026,0.026,0.328,0.304,0.317 (CPU and memory are unevenly distributed, with CPU being more imbalanced. Prioritize balancing CPU usage.) write 2209.8 ms
+[23:42:30] llm    0.633 s -> 0.000,0.000,0.200,0.600,0.200 (Memory is more unevenly distributed than CPU, so balancing memory is more important right now.)
+[23:42:30] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3188.2 ms
+[23:42:32] UPDATE version=llm-0004-234230 weights=0.013,0.013,0.264,0.452,0.258 (Memory is more unevenly distributed than CPU, so balancing memory is more important right now.) write 2174.0 ms
+[23:42:45] llm    0.587 s -> 0.000,0.000,0.200,0.500,0.300 (Memory is more unevenly distributed than CPU, so balancing memory usage is a priority.)
+[23:42:45] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 3540.7 ms
+[23:42:48] UPDATE version=llm-0005-234245 weights=0.006,0.006,0.232,0.476,0.279 (Memory is more unevenly distributed than CPU, so balancing memory usage is a priority.) write 2203.7 ms
+[23:43:00] llm    0.647 s -> 0.000,0.000,0.200,0.400,0.400 (Memory is more unevenly distributed than CPU, so balance and free_memory should be prioritized to avoid overloading memo)
+[23:43:00] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 26 | read 3511.7 ms
+[23:43:03] UPDATE version=llm-0006-234300 weights=0.003,0.003,0.216,0.438,0.340 (Memory is more unevenly distributed than CPU, so balance and free_memory should be prioritized to avoid overloading memory-heavy nodes.) write 2235.1 ms
+[23:43:16] llm    0.615 s -> 0.000,0.000,0.400,0.200,0.400 (CPU is more scarce and unevenly distributed compared to memory, so balancing CPU usage is a priority.)
+[23:43:16] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 25 | read 3802.0 ms
+[23:43:18] UPDATE version=llm-0007-234316 weights=0.002,0.002,0.308,0.319,0.370 (CPU is more scarce and unevenly distributed compared to memory, so balancing CPU usage is a priority.) write 2347.8 ms
+[23:43:31] llm    0.578 s -> 0.000,0.000,0.400,0.300,0.300 (CPU is more unevenly utilized across nodes compared to memory, so balancing CPU load is a priority.)
+[23:43:31] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 23 | read 3744.5 ms
+[23:43:33] UPDATE version=llm-0008-234331 weights=0.001,0.001,0.354,0.309,0.335 (CPU is more unevenly utilized across nodes compared to memory, so balancing CPU load is a priority.) write 2202.1 ms
+[23:43:45] llm    0.731 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is the most constrained resource with one node at 93% reservation and others at 89%, while memory is relatively bala)
+[23:43:45] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 17 | read 3487.3 ms
+[23:43:48] UPDATE version=llm-0009-234345 weights=0.000,0.000,0.377,0.205,0.417 (CPU is the most constrained resource with one node at 93% reservation and others at 89%, while memory is relatively balanced. Balancing CPU usage is critical.) write 2350.2 ms
+[23:44:00] llm    0.616 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is more scarce and unevenly distributed than memory, so balancing CPU load is a priority.)
+[23:44:00] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 9 | read 3601.6 ms
+[23:44:03] UPDATE version=llm-0010-234400 weights=0.000,0.000,0.389,0.152,0.459 (CPU is more scarce and unevenly distributed than memory, so balancing CPU load is a priority.) write 2170.6 ms
+[23:44:16] llm    0.67 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is more scarce and unevenly distributed than memory, so balancing CPU load is the highest priority.)
+[23:44:16] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 8 | read 3806.0 ms
+[23:44:18] UPDATE version=llm-0011-234416 weights=0.000,0.000,0.394,0.126,0.479 (CPU is more scarce and unevenly distributed than memory, so balancing CPU load is the highest priority.) write 2175.0 ms
+[23:44:30] llm    0.652 s -> 0.000,0.000,0.500,0.200,0.300 (CPU is the most constrained resource, with one node already over 100% CPU usage. Balancing CPU load is critical to avoid)
+[23:44:30] look: ip-192-168-18-96.us-west-2.compute.internal cpu 93% mem 15%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 6 | read 3557.3 ms
+[23:44:33] UPDATE version=llm-0012-234430 weights=0.000,0.000,0.447,0.163,0.390 (CPU is the most constrained resource, with one node already over 100% CPU usage. Balancing CPU load is critical to avoid overloading nodes.) write 2198.5 ms
+[23:44:46] llm    0.988 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is the most unevenly distributed resource, with one node at 102% usage while others are significantly lower. Priorit)
+[23:44:46] look: ip-192-168-18-96.us-west-2.compute.internal cpu 80% mem 11%, ip-192-168-49-82.us-west-2.compute.internal cpu 89% mem 73%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 0 | read 3876.5 ms
+[23:44:48] UPDATE version=llm-0013-234446 weights=0.000,0.000,0.424,0.132,0.445 (CPU is the most unevenly distributed resource, with one node at 102% usage while others are significantly lower. Prioritizing free_cpu and balance to even out the load.) write 2190.9 ms
+[23:45:00] llm    0.62 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is more scarce and unevenly distributed compared to memory, so prioritizing free CPU and balance is important.)
+[23:45:00] look: ip-192-168-18-96.us-west-2.compute.internal cpu 68% mem 8%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 89% mem 41% | waiting topsis 0 | read 3585.7 ms
+[23:45:03] UPDATE version=llm-0014-234500 weights=0.000,0.000,0.412,0.116,0.472 (CPU is more scarce and unevenly distributed compared to memory, so prioritizing free CPU and balance is important.) write 2443.5 ms
+[23:45:17] llm    0.775 s -> 0.000,0.000,0.400,0.100,0.500 (CPU is more unevenly distributed than memory, so balance and free_cpu are prioritized. Free_memory is less critical sinc)
+[23:45:17] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 77% mem 38% | waiting topsis 0 | read 4643.7 ms
+[23:45:19] UPDATE version=llm-0015-234517 weights=0.000,0.000,0.400,0.100,0.500 (CPU is more unevenly distributed than memory, so balance and free_cpu are prioritized. Free_memory is less critical since no node is close to memory limits.) write 2678.0 ms
+[23:45:37] llm    0.705 s -> 0.000,0.000,0.350,0.150,0.500 (CPU is more unevenly distributed than memory, so balance and free_cpu are prioritized. Free_memory is less critical as m)
+[23:45:37] look: ip-192-168-18-96.us-west-2.compute.internal cpu 55% mem 4%, ip-192-168-49-82.us-west-2.compute.internal cpu 13% mem 52%, ip-192-168-93-169.us-west-2.compute.internal cpu 26% mem 24% | waiting topsis 0 | read 9517.8 ms
+[23:45:41] UPDATE version=llm-0016-234537 weights=0.000,0.000,0.375,0.125,0.500 (CPU is more unevenly distributed than memory, so balance and free_cpu are prioritized. Free_memory is less critical as memory is less constrained.) write 4134.4 ms

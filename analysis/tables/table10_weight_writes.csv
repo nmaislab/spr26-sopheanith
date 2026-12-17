@@ -1,0 +1,5 @@
+Scenario,K2 writes,K3 Ministral writes,K3 Qwen writes,"LLM answer (s), mean of the faster model to mean of the slower model"
+"Moderate, L3",5.2,12.2,11.6,0.68 to 0.85
+"Moderate, conflict",2.6,3.8,4.2,0.68 to 0.85
+"Competitive, L3",5.2,13.2,13.8,0.71 to 0.88
+"Competitive, conflict",3.2,4.0,4.4,0.83 to 0.88

@@ -1,0 +1,41 @@
+﻿# COMPETITIVE condition for EKS (3 x m5.xlarge, 3920m / about 14793Mi allocatable per node).
+# Same percentages as Minikube. Only about 9 L3 jobs (500m/512Mi) fit at once.
+#   83-244 mixed       1750m + 7200Mi  -> about 51% CPU, 51% memory
+#   16-15  CPU-hot     2900m + 800Mi   -> about 81% CPU, 8% memory
+#   38-44  memory-hot  50m + 11500Mi   -> about 7% CPU, 80% memory
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-mixed, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: ip-192-168-82-62.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "1750m", memory: "7200Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-cpuhot, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: ip-192-168-10-228.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "2900m", memory: "800Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: competitive-memhot, namespace: reasonpod-load, labels: {reasonpod-load: competitive}}
+spec:
+  nodeName: ip-192-168-50-68.us-west-2.compute.internal
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "50m", memory: "11500Mi"}}

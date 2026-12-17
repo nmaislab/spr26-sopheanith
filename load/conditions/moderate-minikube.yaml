@@ -1,0 +1,45 @@
+# MODERATE resource condition for the pilot (background load, about half full,
+# and CPU vs memory pull in different directions):
+#   minikube      2 CPU + 1500Mi  -> about 26% CPU, 25% memory with system pods
+#   minikube-m02  6 CPU +  200Mi  -> about 52% CPU, 6% memory   (CPU is scarce here)
+#   minikube-m03  0.2 CPU + 3900Mi -> about 3% CPU, 51% memory  (memory is scarce here)
+# The pods only RESERVE (requests), they just sleep. Kubernetes sees 12 CPU and
+# 7859Mi per Minikube node, so the percentages are of those numbers.
+#   on:  kubectl apply -f load\conditions\moderate.yaml
+#   off: kubectl delete -f load\conditions\moderate.yaml
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-cp, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: minikube
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "2", memory: "1500Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-m02, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: minikube-m02
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "6", memory: "200Mi"}}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: moderate-m03, namespace: reasonpod-load, labels: {reasonpod-load: moderate}}
+spec:
+  nodeName: minikube-m03
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "200m", memory: "3900Mi"}}

@@ -1,0 +1,15 @@
+﻿apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: reasonpod-weights
+  namespace: kube-system
+data:
+  execution_time: "0.1000"
+  energy: "0.1000"
+  free_cpu: "0.1000"
+  free_memory: "0.6000"
+  balance: "0.1000"
+  source: manual
+  reason: "G1 test: memory first"
+  version: g1-mem
+  updated_at_ms: "0"

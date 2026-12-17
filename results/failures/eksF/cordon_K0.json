@@ -1,0 +1,235 @@
+{
+  "test": "cordon",
+  "arm": "K0",
+  "what": "kubectl cordon minikube-m03, then 10 L1 jobs. A cordoned node must get no new pods.",
+  "run_id": "fail-cordon-k0-162734",
+  "started": "2026-12-02T16:27:34.053150",
+  "jobs": 10,
+  "pods": [
+    {
+      "pod": "rp-fail-cordon-k0-162734-001-plmq4",
+      "job": "rp-fail-cordon-k0-162734-001",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:40Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-002-hqnf7",
+      "job": "rp-fail-cordon-k0-162734-002",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:40Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-003-294kj",
+      "job": "rp-fail-cordon-k0-162734-003",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:40Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-004-sncwl",
+      "job": "rp-fail-cordon-k0-162734-004",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:40Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-005-98dgr",
+      "job": "rp-fail-cordon-k0-162734-005",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:40Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-006-lfs5l",
+      "job": "rp-fail-cordon-k0-162734-006",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:40Z",
+      "scheduled_at": "2026-12-03T00:27:41Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-007-28rgj",
+      "job": "rp-fail-cordon-k0-162734-007",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:41Z",
+      "scheduled_at": "2026-12-03T00:27:41Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-008-4w7pb",
+      "job": "rp-fail-cordon-k0-162734-008",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:41Z",
+      "scheduled_at": "2026-12-03T00:27:41Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-009-v29zh",
+      "job": "rp-fail-cordon-k0-162734-009",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:41Z",
+      "scheduled_at": "2026-12-03T00:27:41Z"
+    },
+    {
+      "pod": "rp-fail-cordon-k0-162734-010-54txt",
+      "job": "rp-fail-cordon-k0-162734-010",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:27:41Z",
+      "scheduled_at": "2026-12-03T00:27:41Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 10,
+      "placed": 10,
+      "done": 0
+    },
+    {
+      "t": 4.8,
+      "pods": 10,
+      "placed": 10,
+      "done": 10
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-cordon-k0-162734-001": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-cordon-k0-162734-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "Scheduled (default-scheduler)": 10,
+    "Pulled (kubelet)": 10,
+    "Created (kubelet)": 10,
+    "Started (kubelet)": 10,
+    "SuccessfulCreate (job-controller)": 10,
+    "Completed (job-controller)": 10
+  },
+  "watched_s": 9.6,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 0.9,
+    "all_placed_s": 0.9,
+    "placed": 10,
+    "succeeded": 10,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-78-112.us-west-2.compute.internal": 6,
+      "ip-192-168-24-133.us-west-2.compute.internal": 4
+    },
+    "on_target_node": 0,
+    "reasons": [
+      "Completed"
+    ]
+  },
+  "status": "ok",
+  "ended": "2026-12-02T16:27:51.217081"
+}

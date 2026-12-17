@@ -1,0 +1,17 @@
+workload,arm,flow_mean_s,std_s,runs,jobs_on_cpu-rich,jobs_on_balanced,jobs_on_mem-rich,run_time_s
+L3,K0 default,60.9,1.8,5,,,,
+L3,K1 fixed,61.8,0.4,5,,,,
+L3,K2 rule,61.6,0.2,5,,,,
+L3,K3 LLM (Ministral),61.5,1.6,5,,,,
+Conflict mix,K0 default,8.7,0.9,5,,,,
+Conflict mix,K1 fixed,9.3,1.5,5,,,,
+Conflict mix,K2 rule,9.0,1.1,5,,,,
+Conflict mix,K3 LLM (Ministral),8.9,0.3,5,,,,
+Load change,K0 default,35.1,0.2,5,,,,
+Load change,K1 fixed,44.4,2.9,5,,,,
+Load change,K2 rule,42.0,0.4,5,,,,
+Load change,K3 LLM (Ministral),42.0,1.4,5,,,,
+"Load change, memory heavy jobs",K0 default,,,,2.0,6.0,12.0,43.5
+"Load change, memory heavy jobs",K1 fixed,,,,1.4,4.0,14.6,57.6
+"Load change, memory heavy jobs",K2 rule,,,,2.0,4.0,14.0,53.2
+"Load change, memory heavy jobs",K3 LLM (Ministral),,,,2.0,4.2,13.8,52.8

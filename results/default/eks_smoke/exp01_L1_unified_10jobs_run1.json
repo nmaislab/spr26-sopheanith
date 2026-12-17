@@ -1,0 +1,658 @@
+{
+  "experiment": {
+    "name": "exp01_L1_unified_10jobs_run1",
+    "experiment_number": 1,
+    "mode": "unified",
+    "level": "L1",
+    "jobs": 10,
+    "run": 1,
+    "scheduler": "default",
+    "seed": 1001,
+    "submitted_at": "2026-12-01T21:05:23.905232+00:00",
+    "ended_at": "2026-12-01T21:05:49.795760+00:00",
+    "clock_offset_ms": null,
+    "clock_uncertainty_ms": null,
+    "timed_out": false,
+    "level_definitions": {
+      "L1": {
+        "workload": "small",
+        "description": "Linear regression, 10,000 points, one pass",
+        "task_size": "small",
+        "task_loc": "110",
+        "cpu_request": "100m",
+        "mem_request": "64Mi",
+        "cpu_limit": "500m",
+        "mem_limit": "128Mi"
+      }
+    },
+    "level_mix": {
+      "L1": 10
+    }
+  },
+  "cluster": {
+    "nodes": [
+      {
+        "name": "ip-192-168-16-15.us-west-2.compute.internal",
+        "ready": true,
+        "roles": [],
+        "allocatable_cpu": "3920m",
+        "allocatable_memory": "15148020Ki"
+      },
+      {
+        "name": "ip-192-168-38-44.us-west-2.compute.internal",
+        "ready": true,
+        "roles": [],
+        "allocatable_cpu": "3920m",
+        "allocatable_memory": "15148020Ki"
+      },
+      {
+        "name": "ip-192-168-83-244.us-west-2.compute.internal",
+        "ready": true,
+        "roles": [],
+        "allocatable_cpu": "3920m",
+        "allocatable_memory": "15148020Ki"
+      }
+    ],
+    "idle_usage_before_run": {
+      "time": 1796159121.49,
+      "nodes": {
+        "ip-192-168-16-15.us-west-2.compute.internal": {
+          "cpu_m": 33.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 390.0,
+          "mem_pct": 2.0
+        },
+        "ip-192-168-38-44.us-west-2.compute.internal": {
+          "cpu_m": 32.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 510.0,
+          "mem_pct": 3.0
+        },
+        "ip-192-168-83-244.us-west-2.compute.internal": {
+          "cpu_m": 26.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 429.0,
+          "mem_pct": 2.0
+        }
+      },
+      "scheduler_pods": {
+        "topsis-scheduler-698958f665-6dknw": {
+          "cpu_m": 20.0,
+          "mem_mi": 78.0
+        }
+      }
+    }
+  },
+  "summary": {
+    "jobs_submitted": 10,
+    "jobs_succeeded": 10,
+    "jobs_failed": 0,
+    "jobs_never_scheduled": 0,
+    "jobs_missing": 0,
+    "failure_rate": 0.0,
+    "makespan_s": 5.0,
+    "throughput_jobs_per_min": 120.0,
+    "node_distribution": {
+      "ip-192-168-16-15.us-west-2.compute.internal": 5,
+      "ip-192-168-83-244.us-west-2.compute.internal": 3,
+      "ip-192-168-38-44.us-west-2.compute.internal": 2
+    },
+    "fail_reasons": {},
+    "scheduling_latency_s": {
+      "count": 10,
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "waiting_time_s": {
+      "count": 10,
+      "mean": 3.5,
+      "std": 0.527,
+      "min": 3.0,
+      "median": 3.5,
+      "p95": 4.0,
+      "max": 4.0
+    },
+    "completion_time_s": {
+      "count": 10,
+      "mean": 3.6,
+      "std": 0.5164,
+      "min": 3.0,
+      "median": 4.0,
+      "p95": 4.0,
+      "max": 4.0
+    },
+    "execution_time_s": {
+      "count": 10,
+      "mean": 0.0429,
+      "std": 0.0213,
+      "min": 0.0117,
+      "median": 0.0484,
+      "p95": 0.0693,
+      "max": 0.0693
+    },
+    "cpu_time_s": {
+      "count": 10,
+      "mean": 0.017,
+      "std": 0.0051,
+      "min": 0.0117,
+      "median": 0.0154,
+      "p95": 0.0259,
+      "max": 0.0259
+    },
+    "cpu_utilization_cores": {
+      "count": 10,
+      "mean": 0.5449,
+      "std": 0.3518,
+      "min": 0.2107,
+      "median": 0.3507,
+      "p95": 0.9996,
+      "max": 0.9996
+    },
+    "peak_memory_mb": {
+      "count": 10,
+      "mean": 11.521,
+      "std": 0.1832,
+      "min": 11.2,
+      "median": 11.565,
+      "p95": 11.73,
+      "max": 11.73
+    },
+    "topsis_total_ms": null,
+    "topsis_calc_ms": null,
+    "topsis_binding_ms": null,
+    "topsis_energy_kj": null,
+    "topsis_closeness": null,
+    "queue_wait_ms": null,
+    "queue_wait_from_created_ms": null,
+    "in_cycle_wait_ms": null,
+    "state_read_ms": null,
+    "filter_ms": null,
+    "topsis_math_ms": null,
+    "decision_ms": null,
+    "bind_ms": null,
+    "event_ms": null,
+    "annotate_ms": null,
+    "end_to_end_ms": null,
+    "attempts": null,
+    "weights_used": {},
+    "by_level": {
+      "L1": {
+        "completion_time_s": {
+          "count": 10,
+          "mean": 3.6,
+          "std": 0.5164,
+          "min": 3.0,
+          "median": 4.0,
+          "p95": 4.0,
+          "max": 4.0
+        },
+        "execution_time_s": {
+          "count": 10,
+          "mean": 0.0429,
+          "std": 0.0213,
+          "min": 0.0117,
+          "median": 0.0484,
+          "p95": 0.0693,
+          "max": 0.0693
+        },
+        "scheduling_latency_s": {
+          "count": 10,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        }
+      }
+    }
+  },
+  "usage_summary": {
+    "node_cpu_pct": {
+      "ip-192-168-16-15.us-west-2.compute.internal": {
+        "mean": 3.0,
+        "max": 6.0
+      },
+      "ip-192-168-38-44.us-west-2.compute.internal": {
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "ip-192-168-83-244.us-west-2.compute.internal": {
+        "mean": 2.5,
+        "max": 5.0
+      }
+    },
+    "node_mem_pct": {
+      "ip-192-168-16-15.us-west-2.compute.internal": {
+        "mean": 2.5,
+        "max": 3.0
+      },
+      "ip-192-168-38-44.us-west-2.compute.internal": {
+        "mean": 3.0,
+        "max": 3.0
+      },
+      "ip-192-168-83-244.us-west-2.compute.internal": {
+        "mean": 2.0,
+        "max": 2.0
+      }
+    },
+    "scheduler_cpu_m": {
+      "topsis-scheduler-698958f665-6dknw": {
+        "mean": 16.0,
+        "max": 20.0
+      }
+    },
+    "scheduler_mem_mi": {
+      "topsis-scheduler-698958f665-6dknw": {
+        "mean": 78.0,
+        "max": 78.0
+      }
+    }
+  },
+  "jobs": [
+    {
+      "job_name": "rp-default-e01-r1-001",
+      "job_index": "1",
+      "pod_name": "rp-default-e01-r1-001-5w2mp",
+      "level": "L1",
+      "node": "ip-192-168-16-15.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:27+00:00",
+      "scheduled": "2026-12-01T21:05:27+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 4.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.014,
+      "cpu_time_s": 0.0133,
+      "cpu_utilization_cores": 0.947,
+      "peak_memory_mb": 11.47,
+      "script_start_epoch": 1796159131.8925,
+      "script_end_epoch": 1796159131.9065,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-002",
+      "job_index": "2",
+      "pod_name": "rp-default-e01-r1-002-2j86p",
+      "level": "L1",
+      "node": "ip-192-168-16-15.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:27+00:00",
+      "scheduled": "2026-12-01T21:05:27+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 4.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.0693,
+      "cpu_time_s": 0.0202,
+      "cpu_utilization_cores": 0.2917,
+      "peak_memory_mb": 11.23,
+      "script_start_epoch": 1796159131.8271,
+      "script_end_epoch": 1796159131.8964,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-003",
+      "job_index": "3",
+      "pod_name": "rp-default-e01-r1-003-j4gkx",
+      "level": "L1",
+      "node": "ip-192-168-83-244.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:27+00:00",
+      "scheduled": "2026-12-01T21:05:27+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 4.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.0488,
+      "cpu_time_s": 0.0177,
+      "cpu_utilization_cores": 0.3616,
+      "peak_memory_mb": 11.48,
+      "script_start_epoch": 1796159131.7381,
+      "script_end_epoch": 1796159131.787,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-004",
+      "job_index": "4",
+      "pod_name": "rp-default-e01-r1-004-gnblm",
+      "level": "L1",
+      "node": "ip-192-168-16-15.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:32+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 3.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.0286,
+      "cpu_time_s": 0.0259,
+      "cpu_utilization_cores": 0.9042,
+      "peak_memory_mb": 11.52,
+      "script_start_epoch": 1796159131.9312,
+      "script_end_epoch": 1796159131.9598,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-005",
+      "job_index": "5",
+      "pod_name": "rp-default-e01-r1-005-54qj9",
+      "level": "L1",
+      "node": "ip-192-168-83-244.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 3.0,
+      "completion_time_s": 3.0,
+      "execution_time_s": 0.0616,
+      "cpu_time_s": 0.013,
+      "cpu_utilization_cores": 0.2107,
+      "peak_memory_mb": 11.68,
+      "script_start_epoch": 1796159131.7478,
+      "script_end_epoch": 1796159131.8095,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-006",
+      "job_index": "6",
+      "pod_name": "rp-default-e01-r1-006-dg7dk",
+      "level": "L1",
+      "node": "ip-192-168-38-44.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:32+00:00",
+      "container_finished": "2026-12-01T21:05:32+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 4.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.0654,
+      "cpu_time_s": 0.0146,
+      "cpu_utilization_cores": 0.2239,
+      "peak_memory_mb": 11.61,
+      "script_start_epoch": 1796159132.2573,
+      "script_end_epoch": 1796159132.3227,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-007",
+      "job_index": "7",
+      "pod_name": "rp-default-e01-r1-007-6p6wv",
+      "level": "L1",
+      "node": "ip-192-168-83-244.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 3.0,
+      "completion_time_s": 3.0,
+      "execution_time_s": 0.0117,
+      "cpu_time_s": 0.0117,
+      "cpu_utilization_cores": 0.9996,
+      "peak_memory_mb": 11.61,
+      "script_start_epoch": 1796159131.6998,
+      "script_end_epoch": 1796159131.7115,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-008",
+      "job_index": "8",
+      "pod_name": "rp-default-e01-r1-008-fn99p",
+      "level": "L1",
+      "node": "ip-192-168-38-44.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:32+00:00",
+      "container_finished": "2026-12-01T21:05:32+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 4.0,
+      "completion_time_s": 4.0,
+      "execution_time_s": 0.0553,
+      "cpu_time_s": 0.0125,
+      "cpu_utilization_cores": 0.2261,
+      "peak_memory_mb": 11.73,
+      "script_start_epoch": 1796159132.2505,
+      "script_end_epoch": 1796159132.3058,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-009",
+      "job_index": "9",
+      "pod_name": "rp-default-e01-r1-009-vz9tl",
+      "level": "L1",
+      "node": "ip-192-168-16-15.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 3.0,
+      "completion_time_s": 3.0,
+      "execution_time_s": 0.026,
+      "cpu_time_s": 0.0246,
+      "cpu_utilization_cores": 0.9447,
+      "peak_memory_mb": 11.68,
+      "script_start_epoch": 1796159131.9357,
+      "script_end_epoch": 1796159131.9617,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    },
+    {
+      "job_name": "rp-default-e01-r1-010",
+      "job_index": "10",
+      "pod_name": "rp-default-e01-r1-010-dgt9m",
+      "level": "L1",
+      "node": "ip-192-168-16-15.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "exit_code": 0,
+      "fail_reason": null,
+      "fail_message": null,
+      "created": "2026-12-01T21:05:28+00:00",
+      "scheduled": "2026-12-01T21:05:28+00:00",
+      "container_started": "2026-12-01T21:05:31+00:00",
+      "container_finished": "2026-12-01T21:05:31+00:00",
+      "scheduling_latency_s": 0.0,
+      "waiting_time_s": 3.0,
+      "completion_time_s": 3.0,
+      "execution_time_s": 0.0479,
+      "cpu_time_s": 0.0163,
+      "cpu_utilization_cores": 0.3397,
+      "peak_memory_mb": 11.2,
+      "script_start_epoch": 1796159131.9458,
+      "script_end_epoch": 1796159131.9937,
+      "workload_status": "succeeded",
+      "topsis_total_ms": null,
+      "topsis_calc_ms": null,
+      "topsis_binding_ms": null,
+      "topsis_energy_kj": null,
+      "topsis_closeness": null,
+      "weights": null,
+      "weights_source": null,
+      "weights_version": null,
+      "ranking": null
+    }
+  ],
+  "usage_samples": [
+    {
+      "time": 1796159128.47,
+      "nodes": {
+        "ip-192-168-16-15.us-west-2.compute.internal": {
+          "cpu_m": 33.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 390.0,
+          "mem_pct": 2.0
+        },
+        "ip-192-168-38-44.us-west-2.compute.internal": {
+          "cpu_m": 32.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 510.0,
+          "mem_pct": 3.0
+        },
+        "ip-192-168-83-244.us-west-2.compute.internal": {
+          "cpu_m": 26.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 429.0,
+          "mem_pct": 2.0
+        }
+      },
+      "scheduler_pods": {
+        "topsis-scheduler-698958f665-6dknw": {
+          "cpu_m": 20.0,
+          "mem_mi": 78.0
+        }
+      }
+    },
+    {
+      "time": 1796159146.46,
+      "nodes": {
+        "ip-192-168-16-15.us-west-2.compute.internal": {
+          "cpu_m": 245.0,
+          "cpu_pct": 6.0,
+          "mem_mi": 456.0,
+          "mem_pct": 3.0
+        },
+        "ip-192-168-38-44.us-west-2.compute.internal": {
+          "cpu_m": 29.0,
+          "cpu_pct": 0.0,
+          "mem_mi": 511.0,
+          "mem_pct": 3.0
+        },
+        "ip-192-168-83-244.us-west-2.compute.internal": {
+          "cpu_m": 203.0,
+          "cpu_pct": 5.0,
+          "mem_mi": 439.0,
+          "mem_pct": 2.0
+        }
+      },
+      "scheduler_pods": {
+        "topsis-scheduler-698958f665-6dknw": {
+          "cpu_m": 12.0,
+          "mem_mi": 78.0
+        }
+      }
+    }
+  ]
+}

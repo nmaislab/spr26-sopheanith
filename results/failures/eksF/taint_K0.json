@@ -1,0 +1,235 @@
+{
+  "test": "taint",
+  "arm": "K0",
+  "what": "Taint minikube-m03 with NoSchedule, then 10 L1 jobs. A tainted node must get no new pods.",
+  "run_id": "fail-taint-k0-162811",
+  "started": "2026-12-02T16:28:11.272660",
+  "jobs": 10,
+  "pods": [
+    {
+      "pod": "rp-fail-taint-k0-162811-001-n8j8b",
+      "job": "rp-fail-taint-k0-162811-001",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:17Z",
+      "scheduled_at": "2026-12-03T00:28:17Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-002-9mk6c",
+      "job": "rp-fail-taint-k0-162811-002",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:17Z",
+      "scheduled_at": "2026-12-03T00:28:17Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-003-kj8qt",
+      "job": "rp-fail-taint-k0-162811-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:17Z",
+      "scheduled_at": "2026-12-03T00:28:17Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-004-54j2n",
+      "job": "rp-fail-taint-k0-162811-004",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-005-v2jnn",
+      "job": "rp-fail-taint-k0-162811-005",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-006-26j7m",
+      "job": "rp-fail-taint-k0-162811-006",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-007-24zl5",
+      "job": "rp-fail-taint-k0-162811-007",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-008-mssq7",
+      "job": "rp-fail-taint-k0-162811-008",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-009-tbggh",
+      "job": "rp-fail-taint-k0-162811-009",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:18Z",
+      "scheduled_at": "2026-12-03T00:28:18Z"
+    },
+    {
+      "pod": "rp-fail-taint-k0-162811-010-dncrl",
+      "job": "rp-fail-taint-k0-162811-010",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:28:19Z",
+      "scheduled_at": "2026-12-03T00:28:19Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 10,
+      "placed": 10,
+      "done": 0
+    },
+    {
+      "t": 4.9,
+      "pods": 10,
+      "placed": 10,
+      "done": 10
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-taint-k0-162811-001": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-taint-k0-162811-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "Scheduled (default-scheduler)": 10,
+    "Pulled (kubelet)": 10,
+    "Created (kubelet)": 10,
+    "Started (kubelet)": 10,
+    "SuccessfulCreate (job-controller)": 10,
+    "Completed (job-controller)": 10
+  },
+  "watched_s": 10.2,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 0.9,
+    "all_placed_s": 0.9,
+    "placed": 10,
+    "succeeded": 10,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-78-112.us-west-2.compute.internal": 6,
+      "ip-192-168-24-133.us-west-2.compute.internal": 4
+    },
+    "on_target_node": 0,
+    "reasons": [
+      "Completed"
+    ]
+  },
+  "status": "ok",
+  "ended": "2026-12-02T16:28:29.112692"
+}

@@ -1,0 +1,111 @@
+{
+  "test": "crash",
+  "arm": "K0",
+  "what": "3 jobs that exit with an error. Expected: Failed (Error), recorded as a failure.",
+  "run_id": "fail-crash-k0-162922",
+  "started": "2026-12-02T16:29:22.969656",
+  "jobs": 3,
+  "pods": [
+    {
+      "pod": "rp-fail-crash-k0-162922-001-s6qb2",
+      "job": "rp-fail-crash-k0-162922-001",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Error",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:28Z",
+      "scheduled_at": "2026-12-03T00:29:28Z"
+    },
+    {
+      "pod": "rp-fail-crash-k0-162922-002-wgr98",
+      "job": "rp-fail-crash-k0-162922-002",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Error",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:28Z",
+      "scheduled_at": "2026-12-03T00:29:28Z"
+    },
+    {
+      "pod": "rp-fail-crash-k0-162922-003-prpl9",
+      "job": "rp-fail-crash-k0-162922-003",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Failed",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Error",
+      "pod_reason": null,
+      "created": "2026-12-03T00:29:28Z",
+      "scheduled_at": "2026-12-03T00:29:28Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 4.8,
+      "pods": 3,
+      "placed": 3,
+      "done": 3
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-crash-k0-162922-001": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-crash-k0-162922-002": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ],
+    "rp-fail-crash-k0-162922-003": [
+      "FailureTarget:BackoffLimitExceeded",
+      "Failed:BackoffLimitExceeded"
+    ]
+  },
+  "events": {
+    "Scheduled (default-scheduler)": 3,
+    "Pulled (kubelet)": 3,
+    "Created (kubelet)": 3,
+    "Started (kubelet)": 3,
+    "SuccessfulCreate (job-controller)": 3,
+    "BackoffLimitExceeded (job-controller)": 3
+  },
+  "watched_s": 9.4,
+  "summary": {
+    "jobs_failed": 3,
+    "job_fail_reasons": [
+      "BackoffLimitExceeded"
+    ],
+    "first_placed_s": 0.9,
+    "all_placed_s": 0.9,
+    "placed": 3,
+    "succeeded": 0,
+    "failed": 3,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-48-70.us-west-2.compute.internal": 2,
+      "ip-192-168-78-112.us-west-2.compute.internal": 1
+    },
+    "on_target_node": 2,
+    "reasons": [
+      "Error"
+    ]
+  },
+  "status": "ok",
+  "ended": "2026-12-02T16:29:37.898131"
+}

@@ -1,0 +1,83 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261203214633
+Username: NITHHH\nysop
+RunAs User: NITHHH\nysop
+Configuration Name: 
+Machine: NITHHH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 31924
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is notes\eksH_console.txt
+
+PS>TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261203220022
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261203220114
+Username: NITHHH\nysop
+RunAs User: NITHHH\nysop
+Configuration Name: 
+Machine: NITHHH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 31924
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is notes\eksH_console.txt
+
+
+
+**********************
+Windows PowerShell transcript end
+End time: 20261203234028
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261203235000
+Username: NITHHH\nysop
+RunAs User: NITHHH\nysop
+Configuration Name: 
+Machine: NITHHH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 31924
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is notes\eksH_console.txt
+
+
+
+
+
+
+
+**********************
+Windows PowerShell transcript end
+End time: 20261204012250
+**********************

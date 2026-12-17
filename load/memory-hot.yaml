@@ -1,0 +1,15 @@
+# Makes minikube-m03 MEMORY hot: reserves 5000Mi (about 64% of what Kubernetes
+# sees) and almost no CPU. The pod only reserves, it just sleeps.
+#   on:  kubectl apply -f load\memory-hot.yaml
+#   off: kubectl delete -f load\memory-hot.yaml
+apiVersion: v1
+kind: Pod
+metadata: {name: memory-hot-m03, namespace: reasonpod-load, labels: {reasonpod-load: memory-hot}}
+spec:
+  nodeName: minikube-m03
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "100m", memory: "5000Mi"}}

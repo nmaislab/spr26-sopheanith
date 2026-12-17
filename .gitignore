@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+*.bak
+# never commit credentials
+*accessKeys*.csv
+*.pem
+kubeconfig*
+.env

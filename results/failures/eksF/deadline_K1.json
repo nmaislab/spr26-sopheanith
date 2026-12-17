@@ -1,0 +1,296 @@
+{
+  "test": "deadline",
+  "arm": "K1",
+  "what": "3 L3 jobs with activeDeadlineSeconds=20 (they need about 90 s). Expected: DeadlineExceeded.",
+  "run_id": "fail-deadline-k1-163314",
+  "started": "2026-12-02T16:33:14.229203",
+  "jobs": 3,
+  "pods": [],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 4.8,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 8.7,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 12.6,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 16.5,
+      "pods": 3,
+      "placed": 3,
+      "done": 0
+    },
+    {
+      "t": 20.5,
+      "pods": 1,
+      "placed": 1,
+      "done": 1
+    },
+    {
+      "t": 24.4,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 28.2,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 32.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 36.0,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 39.9,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 43.8,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 47.6,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 51.5,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 55.3,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 59.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 63.0,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 66.8,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 70.7,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 74.5,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 78.4,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 82.3,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 86.3,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 90.2,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 94.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 97.9,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 101.7,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 105.7,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 109.6,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 113.4,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 117.3,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 121.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 125.0,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 128.9,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 132.8,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 136.6,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 140.5,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 144.3,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 148.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    },
+    {
+      "t": 152.1,
+      "pods": 0,
+      "placed": 0,
+      "done": 0
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-deadline-k1-163314-001": [
+      "FailureTarget:DeadlineExceeded",
+      "Failed:DeadlineExceeded"
+    ],
+    "rp-fail-deadline-k1-163314-002": [
+      "FailureTarget:DeadlineExceeded",
+      "Failed:DeadlineExceeded"
+    ],
+    "rp-fail-deadline-k1-163314-003": [
+      "FailureTarget:DeadlineExceeded",
+      "Failed:DeadlineExceeded"
+    ]
+  },
+  "events": {
+    "Pulled (kubelet)": 3,
+    "Created (kubelet)": 3,
+    "Started (kubelet)": 3,
+    "Killing (kubelet)": 3,
+    "SuccessfulCreate (job-controller)": 3,
+    "SuccessfulDelete (job-controller)": 3,
+    "DeadlineExceeded (job-controller)": 3,
+    "Scheduled (topsis-scheduler)": 3
+  },
+  "watched_s": 156.6,
+  "summary": {
+    "jobs_failed": 3,
+    "job_fail_reasons": [
+      "DeadlineExceeded"
+    ],
+    "first_placed_s": 0.9,
+    "all_placed_s": 0.9,
+    "placed": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {},
+    "on_target_node": 0,
+    "reasons": []
+  },
+  "scheduler_log": [
+    "2026-12-03 00:33:22 INFO com.scheduler.TopsisScheduler refreshWeights WEIGHTS in use: 0.2000,0.2000,0.2000,0.2000,0.2000 source=configmap version=failtest-reset-163315 read_ms=6.743 at=1796258002384 (order: execution_time,energy,free_cpu,free_memory,balance)"
+  ],
+  "status": "ok",
+  "ended": "2026-12-02T16:35:58.980247"
+}

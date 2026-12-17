@@ -1,0 +1,29 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261201191624
+Username: NITHHH\nysop
+RunAs User: NITHHH\nysop
+Configuration Name: 
+Machine: NITHHH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 28424
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is notes\eksB_overnight_console.txt
+PS C:\Users\nysop\Desktop\capstone proposal\Deliverable\Dec7> python pilot.py --tag eksB --conditions moderate competitive --workloads L3 conflict --arms K0 K1 K2 K3 --jobs 40 --runs 5 --real-cpu 0 --provider openai --api-url https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1/chat/completions --model mistral.ministral-3-8b-instruct ; python pilot.py --tag eksB_qwen --conditions moderate competitive --workloads L3 conflict --arms K3 --jobs 40 --runs 5 --real-cpu 0 --provider openai --api-url https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1/chat/completions --model qwen.qwen3-32b-v1:0 --no-think ; python pilot_report.py --tag eksB ; python pilot_report.py --tag eksB_qwen ; eksctl delete cluster -f cloud\cluster.yaml --disable-nodegroup-eviction ; Stop-Transcript
+
+
+
+
+
+**********************
+Windows PowerShell transcript end
+End time: 20261202004944
+**********************

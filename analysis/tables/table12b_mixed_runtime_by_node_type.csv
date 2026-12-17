@@ -1,0 +1,13 @@
+Setup,Node type,SM jobs (5 runs),Mean run time (s),Run time range (s),Mean CPU used (cores)
+K0 default,cpu-rich,10,16.3,16 to 17,1.00
+K0 default,balanced,30,25.7,19 to 31,1.00
+K0 default,mem-rich,60,56.9,56 to 58,0.66
+K1 fixed,cpu-rich,7,16.6,16 to 17,1.00
+K1 fixed,balanced,20,18.5,18 to 19,1.00
+K1 fixed,mem-rich,73,72.2,59 to 85,0.53
+K2 rule,cpu-rich,10,16.3,16 to 17,1.00
+K2 rule,balanced,20,18.5,18 to 19,1.00
+K2 rule,mem-rich,70,68.3,61 to 73,0.56
+K3 LLM,cpu-rich,10,16.3,16 to 17,1.00
+K3 LLM,balanced,21,19.3,18 to 28,1.00
+K3 LLM,mem-rich,69,68.3,56 to 76,0.56

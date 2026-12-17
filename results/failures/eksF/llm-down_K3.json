@@ -1,0 +1,241 @@
+{
+  "test": "llm-down",
+  "arm": "K3",
+  "what": "K3 only: advisor in llm mode pointed at an Ollama address that does not answer, 10 L1 jobs. Every LLM call fails, the fallback keeps the weights, scheduling goes on.",
+  "run_id": "fail-llm-down-k3-163826",
+  "started": "2026-12-02T16:38:26.505946",
+  "advisor_running": true,
+  "jobs": 10,
+  "pods": [
+    {
+      "pod": "rp-fail-llm-down-k3-163826-001-p97qc",
+      "job": "rp-fail-llm-down-k3-163826-001",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:41Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-002-nccmr",
+      "job": "rp-fail-llm-down-k3-163826-002",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-003-g5nbk",
+      "job": "rp-fail-llm-down-k3-163826-003",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-004-xrdsk",
+      "job": "rp-fail-llm-down-k3-163826-004",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-005-hl2ck",
+      "job": "rp-fail-llm-down-k3-163826-005",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-006-j6mhb",
+      "job": "rp-fail-llm-down-k3-163826-006",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-007-h4d6b",
+      "job": "rp-fail-llm-down-k3-163826-007",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-008-fskfg",
+      "job": "rp-fail-llm-down-k3-163826-008",
+      "node": "ip-192-168-24-133.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-009-wk8pf",
+      "job": "rp-fail-llm-down-k3-163826-009",
+      "node": "ip-192-168-78-112.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:42Z"
+    },
+    {
+      "pod": "rp-fail-llm-down-k3-163826-010-v597z",
+      "job": "rp-fail-llm-down-k3-163826-010",
+      "node": "ip-192-168-48-70.us-west-2.compute.internal",
+      "phase": "Succeeded",
+      "scheduled_condition": "True",
+      "scheduled_reason": null,
+      "scheduled_message": "",
+      "waiting_reason": null,
+      "terminated_reason": "Completed",
+      "pod_reason": null,
+      "created": "2026-12-03T00:38:42Z",
+      "scheduled_at": "2026-12-03T00:38:44Z"
+    }
+  ],
+  "history": [
+    {
+      "t": 0.9,
+      "pods": 10,
+      "placed": 9,
+      "done": 0
+    },
+    {
+      "t": 4.8,
+      "pods": 10,
+      "placed": 10,
+      "done": 10
+    }
+  ],
+  "job_conditions": {
+    "rp-fail-llm-down-k3-163826-001": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-002": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-003": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-004": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-005": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-006": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-007": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-008": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-009": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ],
+    "rp-fail-llm-down-k3-163826-010": [
+      "SuccessCriteriaMet:CompletionsReached",
+      "Complete:CompletionsReached"
+    ]
+  },
+  "events": {
+    "Pulled (kubelet)": 10,
+    "Created (kubelet)": 10,
+    "Started (kubelet)": 10,
+    "SuccessfulCreate (job-controller)": 10,
+    "Completed (job-controller)": 10,
+    "Scheduled (topsis-scheduler)": 10
+  },
+  "watched_s": 9.8,
+  "summary": {
+    "jobs_failed": 0,
+    "job_fail_reasons": [],
+    "first_placed_s": 0.9,
+    "all_placed_s": 4.8,
+    "placed": 10,
+    "succeeded": 10,
+    "failed": 0,
+    "never_placed": 0,
+    "nodes": {
+      "ip-192-168-24-133.us-west-2.compute.internal": 4,
+      "ip-192-168-78-112.us-west-2.compute.internal": 3,
+      "ip-192-168-48-70.us-west-2.compute.internal": 3
+    },
+    "on_target_node": 3,
+    "reasons": [
+      "Completed"
+    ]
+  },
+  "scheduler_log": [],
+  "llm_calls": 2,
+  "llm_failures": 2,
+  "advisor_writes": 0,
+  "status": "ok",
+  "ended": "2026-12-02T16:38:52.860874"
+}

@@ -1,0 +1,21 @@
+Setup,Run,Cluster,SM jobs CPU-rich / balanced / memory-rich (of 20),Mean SM job run time (s),Flow time (s)
+K0 default,1,A,2 / 6 / 12,43.4,34.9
+K0 default,2,A,2 / 6 / 12,43.5,35.0
+K0 default,3,A,2 / 6 / 12,43.2,35.0
+K0 default,4,B,2 / 6 / 12,43.7,35.1
+K0 default,5,B,2 / 6 / 12,43.8,35.4
+K1 fixed,1,A,1 / 4 / 15,61.5,46.9
+K1 fixed,2,A,1 / 4 / 15,61.1,46.5
+K1 fixed,3,A,1 / 4 / 15,61.0,46.2
+K1 fixed,4,B,2 / 4 / 14,52.1,41.3
+K1 fixed,5,B,2 / 4 / 14,52.3,41.3
+K2 rule,1,A,2 / 4 / 14,52.3,41.4
+K2 rule,2,A,2 / 4 / 14,53.6,42.2
+K2 rule,3,A,2 / 4 / 14,53.4,41.9
+K2 rule,4,B,2 / 4 / 14,53.4,42.1
+K2 rule,5,B,2 / 4 / 14,53.2,42.2
+K3 LLM,1,A,2 / 5 / 13,48.5,39.6
+K3 LLM,2,A,2 / 4 / 14,54.1,42.5
+K3 LLM,3,A,2 / 4 / 14,54.0,42.4
+K3 LLM,4,B,2 / 4 / 14,53.4,42.5
+K3 LLM,5,B,2 / 4 / 14,54.1,43.1

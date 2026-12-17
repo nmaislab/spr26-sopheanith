@@ -1,0 +1,63 @@
+﻿# TOPSIS scheduler 2.3 on EKS. Apply rbac-update.yaml first (the ClusterRole).
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: topsis-scheduler
+  namespace: kube-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: topsis-scheduler
+subjects:
+- kind: ServiceAccount
+  name: topsis-scheduler
+  namespace: kube-system
+roleRef:
+  kind: ClusterRole
+  name: topsis-scheduler
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: reasonpod-weights
+  namespace: kube-system
+data:
+  execution_time: "0.2000"
+  energy: "0.2000"
+  free_cpu: "0.2000"
+  free_memory: "0.2000"
+  balance: "0.2000"
+  source: fixed
+  reason: "start: equal weights"
+  version: init
+  updated_at_ms: "0"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: topsis-scheduler
+  namespace: kube-system
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: topsis-scheduler
+  template:
+    metadata:
+      labels:
+        app: topsis-scheduler
+    spec:
+      serviceAccountName: topsis-scheduler
+      containers:
+      - name: scheduler
+        image: <AWS_ACCOUNT_ID>.dkr.ecr.us-west-2.amazonaws.com/topsis-scheduler:weights-2.4@sha256:a22845d689f1fa53809b9a900e0696292935836ce7b77a8ed90977035134eb72
+        imagePullPolicy: IfNotPresent
+        resources:
+          requests:
+            cpu: 200m
+            memory: 256Mi
+          limits:
+            cpu: "1"
+            memory: 512Mi

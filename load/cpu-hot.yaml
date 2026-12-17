@@ -1,0 +1,15 @@
+# Makes minikube-m02 CPU hot: reserves 8 CPU (about 67% of what Kubernetes
+# sees) and almost no memory. The pod only reserves, it just sleeps.
+#   on:  kubectl apply -f load\cpu-hot.yaml
+#   off: kubectl delete -f load\cpu-hot.yaml
+apiVersion: v1
+kind: Pod
+metadata: {name: cpu-hot-m02, namespace: reasonpod-load, labels: {reasonpod-load: cpu-hot}}
+spec:
+  nodeName: minikube-m02
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: sleep
+    image: python:3.10-slim
+    command: ["sleep", "infinity"]
+    resources: {requests: {cpu: "8", memory: "100Mi"}}

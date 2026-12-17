@@ -1,0 +1,10 @@
+2026-12-02 04:42:51 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-02 04:42:51 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 25.377 ms
+2026-12-02 04:42:52 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-02 04:42:52 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 20.635 ms
+2026-12-02 04:42:53 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-02 04:42:53 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 23.280 ms
+2026-12-02 04:42:54 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-02 04:42:54 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 29.052 ms
+2026-12-02 04:42:55 INFO com.scheduler.TopsisScheduler main Starting scheduling cycle
+2026-12-02 04:42:55 INFO com.scheduler.TopsisScheduler refreshCluster Read cluster once: 0 pods waiting for topsis-scheduler, 3 nodes with active pods, in 25.823 ms

@@ -1,0 +1,5 @@
+model,temperature,first_load_s,memory_gb,latency_median_s,latency_p95_s,valid_rate,sensible_rate,max_weight_std_between_repeats,avg_distance_from_k2_rule
+qwen2.5:1.5b,0.0,64.57,1.17,2.675,2.764,20/20,5/15,0.0,0.521
+qwen2.5:3b,0.0,5.32,2.16,2.966,3.051,20/20,5/15,0.0,1.586
+llama3.2:3b,0.0,27.9,2.56,3.15,3.295,20/20,5/15,0.0,0.441
+gemma2:2b,0.0,36.09,1.93,3.283,3.659,20/20,5/15,0.0,0.546

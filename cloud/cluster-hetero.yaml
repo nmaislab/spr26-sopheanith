@@ -1,0 +1,42 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: reasonpod
+  region: us-west-2
+  version: "1.34"
+
+vpc:
+  nat:
+    gateway: Disable
+
+managedNodeGroups:
+  - name: cpu-rich
+    instanceType: c5.xlarge
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 2
+    volumeSize: 30
+    privateNetworking: false
+    labels: {role: worker, shape: cpu-rich}
+    tags: {project: reasonpod}
+
+  - name: balanced
+    instanceType: m5.xlarge
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 2
+    volumeSize: 30
+    privateNetworking: false
+    labels: {role: worker, shape: balanced}
+    tags: {project: reasonpod}
+
+  - name: mem-rich
+    instanceType: r5.xlarge
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 2
+    volumeSize: 30
+    privateNetworking: false
+    labels: {role: worker, shape: mem-rich}
+    tags: {project: reasonpod}
